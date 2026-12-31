@@ -1,4 +1,4 @@
-# MESEC-BR v11.1.0
+# MESEC-BR v11.2.0
 
 Código-fonte corrigido do TCC **“Modelo Estocástico Simplificado da Expansão
 do Crédito e a Ocorrência de Crises Econômicas no Brasil”**, de Pedro Henrique
@@ -55,7 +55,7 @@ Para baixar novamente as séries do SGS:
 .venv/bin/python mesec_br.py --extensions --refresh-data
 ```
 
-Notebook de leitura e execução: `MESEC_BR_11_1.ipynb`.
+Notebook de leitura e execução: `MESEC_BR_11_2.ipynb`.
 
 ## Estrutura
 
@@ -98,6 +98,10 @@ não se deve presumir permissão além daquela concedida pela legislação
 aplicável e pelas regras da plataforma onde o repositório estiver publicado.
 A escolha da licença depende do autor.
 
-## Robustez v11.1.0
+## Robustez v11.2.0
 
 Execute `.venv/bin/python robustez.py` para gerar sensibilidade, custo-perda, revisões do filtro e avaliação pseudo-fora-da-amostra. Veja `ROBUSTEZ_RESULTADOS.md`.
+
+## Inferência final v11.2.0
+
+Execute `.venv/bin/python inferencia_final.py` para Diebold-Mariano HAC, incerteza das métricas, quebras, sensibilidade do ensemble e indicadores alternativos. Veja `INFERENCIA_FINAL_RESULTADOS.md`. Licença MIT.

@@ -1,4 +1,4 @@
-# Reprodutibilidade — MESEC-BR v11.1.0
+# Reprodutibilidade — MESEC-BR v11.2.0
 
 Este documento descreve como reproduzir os resultados versionados sem alterar
 silenciosamente a amostra. Ele não substitui `CORRECOES_E_RESULTADOS.md` nem
@@ -123,7 +123,7 @@ saídas exige comparação de conteúdo, não apenas rejeição automática.
 - `output/results_extensoes.json` — CCF, projeções locais, VAR/Granger, gate
   Johansen/VECM, M0–M3 e Logit Firth.
 - CSVs de calibração e séries do gap em `output/`.
-- `MESEC_BR_11_1.ipynb` — notebook de leitura/execução resumida; os scripts e
+- `MESEC_BR_11_2.ipynb` — notebook de leitura/execução resumida; os scripts e
   JSONs são a fonte primária de auditoria.
 
 ## Limitações que afetam a reprodução e a interpretação

@@ -16,6 +16,7 @@ test:
 run:
 	$(PY) mesec_br.py --extensions
 	.venv/bin/python robustez.py
+	.venv/bin/python inferencia_final.py
 
 run-core:
 	$(PY) mesec_br.py

@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "Se utilizar este código, cite-o conforme abaixo."
-title: "MESEC-BR v11.1.0 — Modelo Estocástico Simplificado da Expansão do Crédito e a Ocorrência de Crises Econômicas no Brasil"
+title: "MESEC-BR v11.2.0 — Modelo Estocástico Simplificado da Expansão do Crédito e a Ocorrência de Crises Econômicas no Brasil"
 type: software
 authors:
   - family-names: "Soares"
     given-names: "Pedro Henrique Almeida"
-version: "11.1.0"
+version: "11.2.0"
 date-released: "2026-12-31"
 repository-code: "https://github.com/pedrohenriquefpt2-creator/mesec-br-v10-2"
 abstract: "Código corrigido do MESEC-BR: gap de crédito em pontos percentuais, filtro HP one-sided com burn-in, métricas coerentes, validação temporal, tendência HAC, bootstrap AR(1), ensemble por mistura de trajetórias e extensões redesenhadas."
