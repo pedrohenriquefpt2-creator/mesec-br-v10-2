@@ -40,7 +40,7 @@ Somente quatro recessões têm janela completa após o burn-in: 2003,
 | Mensal, lambda 1600 | 0/4 | sem alertas | 0,000 |
 | Mensal, lambda 129600 | 1/4 | 53,3% | 0,061 |
 | Mensal, lambda 32400000 | 3/4 | 34,8% | -0,187 |
-| Trimestral, lambda 400000 | 3/4 | 37,5% | -0,168 |
+| Trimestral, lambda 400000 | 3/4 | 36,2% | -0,151 |
 
 A taxa-base das janelas pré-recessão é 42,1%. Portanto, nas especificações
 de lambda muito alto, sinalizar 3/4 eventos vem com precisão abaixo da
