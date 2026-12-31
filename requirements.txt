@@ -1,3 +1,6 @@
+# Dependências de execução do MESEC-BR v11.0.0.
+# As faixas evitam quebras conhecidas de API, mas não substituem um lockfile.
+# Para testes, instale também: pytest
 numpy>=1.26,<3
 pandas>=2.1,<4
 scipy>=1.11,<2

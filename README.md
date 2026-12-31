@@ -1,4 +1,4 @@
-# MESEC-BR v11.0.0
+# MESEC-BR v11.1.0
 
 Código-fonte corrigido do TCC **“Modelo Estocástico Simplificado da Expansão
 do Crédito e a Ocorrência de Crises Econômicas no Brasil”**, de Pedro Henrique
@@ -20,7 +20,7 @@ no histórico do Git, no commit
 - Tendência com erros-padrão HAC e diagnósticos.
 - Bootstrap AR(1) com intercepto e incerteza paramétrica.
 - Ensemble por mistura de trajetórias inteiras.
-- Download/cache das séries SGS com metadados e hash SHA-256.
+- Download/cache das séries SGS com metadados; hashes SHA-256 do cache congelado documentados em `data/README.md`.
 - Correção da série do PIB acumulado em 12 meses: **4382**, não 4380.
 
 ## Extensões redesenhadas
@@ -55,7 +55,7 @@ Para baixar novamente as séries do SGS:
 .venv/bin/python mesec_br.py --extensions --refresh-data
 ```
 
-Notebook de leitura e execução: `MESEC_BR_11_0.ipynb`.
+Notebook de leitura e execução: `MESEC_BR_11_1.ipynb`.
 
 ## Estrutura
 
@@ -79,3 +79,25 @@ Notebook de leitura e execução: `MESEC_BR_11_0.ipynb`.
 
 Recall dentro da amostra não é prova de capacidade preditiva, e o intervalo
 do ensemble não é um intervalo de confiança frequentista calibrado.
+
+## Reprodutibilidade e licença
+
+O roteiro completo de instalação, execução, testes, verificação de hashes,
+dados congelados e limitações está em `REPRODUCIBILITY.md`. Atalhos locais:
+
+```bash
+make setup
+make test
+make run
+make hashes
+```
+
+**Licença:** nenhuma licença de uso, cópia, modificação ou redistribuição foi
+escolhida até esta versão. A ausência de um arquivo `LICENSE` significa que
+não se deve presumir permissão além daquela concedida pela legislação
+aplicável e pelas regras da plataforma onde o repositório estiver publicado.
+A escolha da licença depende do autor.
+
+## Robustez v11.1.0
+
+Execute `.venv/bin/python robustez.py` para gerar sensibilidade, custo-perda, revisões do filtro e avaliação pseudo-fora-da-amostra. Veja `ROBUSTEZ_RESULTADOS.md`.
