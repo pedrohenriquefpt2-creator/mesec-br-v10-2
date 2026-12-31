@@ -1,0 +1,1685 @@
+{
+  "versao": "11.0.0-dev-extensoes",
+  "amostra_ate": "2026-08-01",
+  "series": {
+    "credito": {
+      "20622": {
+        "codigo_sgs": 20622,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20622/dados?formato=json&dataInicial=01%2F07%2F1995&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "1995-07-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:37.460341-03:00",
+        "arquivo_cache": "data/sgs_20622.csv",
+        "sha256_cache": "9b2b7319be0c1681085bcd611f87b739051800bd3beeb18c9950a22c0cc59280",
+        "n_obs": 374,
+        "inicio": "1995-07-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": []
+      },
+      "20539": {
+        "codigo_sgs": 20539,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=01%2F02%2F2003&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2003-02-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:38.854330-03:00",
+        "arquivo_cache": "data/sgs_20539.csv",
+        "sha256_cache": "76f022f2d98bfb506dcd4c1c5bbd5a5242aa1fe0415a8498f91afd102003aa3e",
+        "n_obs": 283,
+        "inicio": "2003-02-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": []
+      },
+      "4382": {
+        "codigo_sgs": 4382,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01%2F02%2F2003&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2003-02-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:40.707887-03:00",
+        "arquivo_cache": "data/sgs_4382.csv",
+        "sha256_cache": "3ebe09be301cfd942c59f3f935824cb8dec633c4050a37cd92687ab35efdc702",
+        "n_obs": 283,
+        "inicio": "2003-02-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": []
+      }
+    },
+    "extensoes": {
+      "inad_total": {
+        "codigo_sgs": 21082,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados?formato=json&dataInicial=01%2F03%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-03-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:42.779638-03:00",
+        "arquivo_cache": "data/sgs_21082.csv",
+        "sha256_cache": "8309f3fee4c9dbd9c7fb1e5260f4e4f041aefb0911746ca0260c4e4efaf72e0c",
+        "n_obs": 186,
+        "inicio": "2011-03-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Inadimplência >90 dias, total (%)"
+      },
+      "inad_pj": {
+        "codigo_sgs": 21083,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21083/dados?formato=json&dataInicial=01%2F03%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-03-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:44.939189-03:00",
+        "arquivo_cache": "data/sgs_21083.csv",
+        "sha256_cache": "e32794540f323c1dc15447acd601924d0e07380cbf843feb582176455d3f7b08",
+        "n_obs": 186,
+        "inicio": "2011-03-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Inadimplência >90 dias, PJ total (%)"
+      },
+      "inad_pf": {
+        "codigo_sgs": 21084,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21084/dados?formato=json&dataInicial=01%2F03%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-03-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:47.782917-03:00",
+        "arquivo_cache": "data/sgs_21084.csv",
+        "sha256_cache": "f178239cd162c9b50f5de8f95c39ecc4ac3ca64277b24f39360801297bac10b3",
+        "n_obs": 186,
+        "inicio": "2011-03-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Inadimplência >90 dias, PF total (%)"
+      },
+      "selic_efetiva": {
+        "codigo_sgs": 4189,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados?formato=json&dataInicial=01%2F01%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-01-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:50.581821-03:00",
+        "arquivo_cache": "data/sgs_4189.csv",
+        "sha256_cache": "55d1e3b99bc3ba1a865789d95c1abe04ac31c57deffeb6579029ad3bb0aef44f",
+        "n_obs": 188,
+        "inicio": "2011-01-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Selic efetiva média mensal anualizada (% a.a.)"
+      },
+      "ipca_12m": {
+        "codigo_sgs": 13522,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01%2F01%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-01-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:52.035142-03:00",
+        "arquivo_cache": "data/sgs_13522.csv",
+        "sha256_cache": "0597bc04294a600f6fa65f8fcc84543049962ae19f570b852b3984b027ef79b3",
+        "n_obs": 188,
+        "inicio": "2011-01-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "IPCA acumulado em 12 meses (%)"
+      },
+      "desemprego": {
+        "codigo_sgs": 24369,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01%2F03%2F2012&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2012-03-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:55.924150-03:00",
+        "arquivo_cache": "data/sgs_24369.csv",
+        "sha256_cache": "e572822c9ca9743e9973eb5aeadda238074cc1b2c5490c24804da702f96aa160",
+        "n_obs": 174,
+        "inicio": "2012-03-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Taxa de desocupação PNAD Contínua, trimestre móvel (%)"
+      },
+      "comprometimento_renda": {
+        "codigo_sgs": 29034,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados?formato=json&dataInicial=01%2F01%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-01-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:58.197959-03:00",
+        "arquivo_cache": "data/sgs_29034.csv",
+        "sha256_cache": "ed23bf46602cfb6d6956f71a11e3a8133d98abbcd1f56d6bb7331823ba44f7e5",
+        "n_obs": 188,
+        "inicio": "2011-01-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Comprometimento de renda das famílias (%)"
+      },
+      "endividamento_familias": {
+        "codigo_sgs": 29037,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.29037/dados?formato=json&dataInicial=01%2F01%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-01-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:01:00.634247-03:00",
+        "arquivo_cache": "data/sgs_29037.csv",
+        "sha256_cache": "23e0e488677cbe077193e1e0dd137ae428a4099e97274f09049182e5e960bdad",
+        "n_obs": 188,
+        "inicio": "2011-01-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Endividamento das famílias/renda 12m (%)"
+      },
+      "endividamento_sem_habitacional": {
+        "codigo_sgs": 29038,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.29038/dados?formato=json&dataInicial=01%2F01%2F2011&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2011-01-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:01:02.837128-03:00",
+        "arquivo_cache": "data/sgs_29038.csv",
+        "sha256_cache": "132ee6e657210fc63aa009c7261b5c2642c6e4f63c62801567aac6571c3d4036",
+        "n_obs": 188,
+        "inicio": "2011-01-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": [],
+        "descricao": "Endividamento sem crédito habitacional/renda 12m (%)"
+      }
+    }
+  },
+  "estado_atual": {
+    "data": "2026-08-01",
+    "credito_pib": 55.24,
+    "gap_pp": -0.4515465481681744,
+    "inad_total": 5.06,
+    "inad_pj": 3.36,
+    "inad_pf": 6.04,
+    "selic_efetiva": 13.94,
+    "ipca_12m": 4.22,
+    "selic_real": 9.32642487046631,
+    "desemprego": 5.3,
+    "comprometimento_renda": 28.93,
+    "endividamento_familias": 50.08
+  },
+  "estacionariedade": {
+    "credito_pib": {
+      "n_obs": 374,
+      "inicio": "1995-07-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.5839872019672835,
+      "kpss_nivel_p": 0.01,
+      "adf_diferenca_p": 0.026131711936246298,
+      "kpss_diferenca_p": 0.038806671137506805,
+      "compativel_I1": false,
+      "compativel_I0": false
+    },
+    "gap_pp": {
+      "n_obs": 315,
+      "inicio": "2000-06-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.033141845877624004,
+      "kpss_nivel_p": 0.0990204568187955,
+      "adf_diferenca_p": 0.0002945117801949558,
+      "kpss_diferenca_p": 0.1,
+      "compativel_I1": false,
+      "compativel_I0": true
+    },
+    "inad_total": {
+      "n_obs": 186,
+      "inicio": "2011-03-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.5975911985159182,
+      "kpss_nivel_p": 0.1,
+      "adf_diferenca_p": 0.0551147240671569,
+      "kpss_diferenca_p": 0.1,
+      "compativel_I1": false,
+      "compativel_I0": false
+    },
+    "inad_pj": {
+      "n_obs": 186,
+      "inicio": "2011-03-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.18867842359136444,
+      "kpss_nivel_p": 0.1,
+      "adf_diferenca_p": 0.06264590701791302,
+      "kpss_diferenca_p": 0.1,
+      "compativel_I1": false,
+      "compativel_I0": false
+    },
+    "inad_pf": {
+      "n_obs": 186,
+      "inicio": "2011-03-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.4057465353328638,
+      "kpss_nivel_p": 0.04397966042609498,
+      "adf_diferenca_p": 0.07539826720802614,
+      "kpss_diferenca_p": 0.05574386756663006,
+      "compativel_I1": false,
+      "compativel_I0": false
+    },
+    "selic_real": {
+      "n_obs": 188,
+      "inicio": "2011-01-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.6257396595285631,
+      "kpss_nivel_p": 0.1,
+      "adf_diferenca_p": 3.786557959722073e-05,
+      "kpss_diferenca_p": 0.1,
+      "compativel_I1": false,
+      "compativel_I0": false
+    },
+    "ipca_12m": {
+      "n_obs": 188,
+      "inicio": "2011-01-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.06414333717161722,
+      "kpss_nivel_p": 0.1,
+      "adf_diferenca_p": 0.0005213864443653221,
+      "kpss_diferenca_p": 0.1,
+      "compativel_I1": false,
+      "compativel_I0": false
+    },
+    "desemprego": {
+      "n_obs": 174,
+      "inicio": "2012-03-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.6169315234554545,
+      "kpss_nivel_p": 0.06620284196055772,
+      "adf_diferenca_p": 0.07662446923603967,
+      "kpss_diferenca_p": 0.0703238694833847,
+      "compativel_I1": false,
+      "compativel_I0": false
+    },
+    "endividamento_familias": {
+      "n_obs": 188,
+      "inicio": "2011-01-01",
+      "fim": "2026-08-01",
+      "adf_nivel_p": 0.5161022511182896,
+      "kpss_nivel_p": 0.01,
+      "adf_diferenca_p": 0.00147475809419018,
+      "kpss_diferenca_p": 0.1,
+      "compativel_I1": true,
+      "compativel_I0": false
+    }
+  },
+  "ccf_pre_branqueada": {
+    "gap_para_inad_total": {
+      "ar_lags_x": 12,
+      "n_obs": 186,
+      "interpretacao_lag": "lag positivo: x antecede y",
+      "pico_absoluto": {
+        "lag_meses": -7,
+        "correlacao": 0.3223687417727777,
+        "n_pares": 167,
+        "banda_aprox_95": 0.1516693535766908
+      },
+      "correlacoes": [
+        {
+          "lag_meses": -24,
+          "correlacao": -0.0017605323685138384,
+          "n_pares": 150,
+          "banda_aprox_95": 0.1600333298618343
+        },
+        {
+          "lag_meses": -23,
+          "correlacao": -0.09796305879894399,
+          "n_pares": 151,
+          "banda_aprox_95": 0.15950253791914726
+        },
+        {
+          "lag_meses": -22,
+          "correlacao": -0.055408083396855455,
+          "n_pares": 152,
+          "banda_aprox_95": 0.1589769927081473
+        },
+        {
+          "lag_meses": -21,
+          "correlacao": -0.08383364991923528,
+          "n_pares": 153,
+          "banda_aprox_95": 0.15845660835707087
+        },
+        {
+          "lag_meses": -20,
+          "correlacao": -0.016368352098930894,
+          "n_pares": 154,
+          "banda_aprox_95": 0.15794130094897454
+        },
+        {
+          "lag_meses": -19,
+          "correlacao": 0.31862056127208044,
+          "n_pares": 155,
+          "banda_aprox_95": 0.15743098846488976
+        },
+        {
+          "lag_meses": -18,
+          "correlacao": -0.06100136206236285,
+          "n_pares": 156,
+          "banda_aprox_95": 0.15692559072898538
+        },
+        {
+          "lag_meses": -17,
+          "correlacao": -0.015760861425685408,
+          "n_pares": 157,
+          "banda_aprox_95": 0.15642502935565394
+        },
+        {
+          "lag_meses": -16,
+          "correlacao": -0.09105151737207234,
+          "n_pares": 158,
+          "banda_aprox_95": 0.15592922769844308
+        },
+        {
+          "lag_meses": -15,
+          "correlacao": -0.0021144639128015423,
+          "n_pares": 159,
+          "banda_aprox_95": 0.15543811080075626
+        },
+        {
+          "lag_meses": -14,
+          "correlacao": 0.021872661324032382,
+          "n_pares": 160,
+          "banda_aprox_95": 0.1549516053482506
+        },
+        {
+          "lag_meses": -13,
+          "correlacao": -0.039457240029856754,
+          "n_pares": 161,
+          "banda_aprox_95": 0.15446963962286372
+        },
+        {
+          "lag_meses": -12,
+          "correlacao": -0.16305194990167374,
+          "n_pares": 162,
+          "banda_aprox_95": 0.15399214345840367
+        },
+        {
+          "lag_meses": -11,
+          "correlacao": -0.0282428716492449,
+          "n_pares": 163,
+          "banda_aprox_95": 0.15351904819763965
+        },
+        {
+          "lag_meses": -10,
+          "correlacao": -0.12117408223690751,
+          "n_pares": 164,
+          "banda_aprox_95": 0.15305028665083395
+        },
+        {
+          "lag_meses": -9,
+          "correlacao": 0.07234374699370749,
+          "n_pares": 165,
+          "banda_aprox_95": 0.1525857930556585
+        },
+        {
+          "lag_meses": -8,
+          "correlacao": 0.009343527708777229,
+          "n_pares": 166,
+          "banda_aprox_95": 0.15212550303844122
+        },
+        {
+          "lag_meses": -7,
+          "correlacao": 0.3223687417727777,
+          "n_pares": 167,
+          "banda_aprox_95": 0.1516693535766908
+        },
+        {
+          "lag_meses": -6,
+          "correlacao": -0.0694086109662367,
+          "n_pares": 168,
+          "banda_aprox_95": 0.15121728296285006
+        },
+        {
+          "lag_meses": -5,
+          "correlacao": -0.003696945248170804,
+          "n_pares": 169,
+          "banda_aprox_95": 0.15076923076923077
+        },
+        {
+          "lag_meses": -4,
+          "correlacao": -0.11585233237011094,
+          "n_pares": 170,
+          "banda_aprox_95": 0.1503251378140846
+        },
+        {
+          "lag_meses": -3,
+          "correlacao": 0.07797964790231941,
+          "n_pares": 171,
+          "banda_aprox_95": 0.14988494612876702
+        },
+        {
+          "lag_meses": -2,
+          "correlacao": -0.09459125902966033,
+          "n_pares": 172,
+          "banda_aprox_95": 0.14944859892595258
+        },
+        {
+          "lag_meses": -1,
+          "correlacao": 0.05011344735147464,
+          "n_pares": 173,
+          "banda_aprox_95": 0.14901604056886228
+        },
+        {
+          "lag_meses": 0,
+          "correlacao": -0.20114939156533929,
+          "n_pares": 174,
+          "banda_aprox_95": 0.14858721654146506
+        },
+        {
+          "lag_meses": 1,
+          "correlacao": -0.06056535851238646,
+          "n_pares": 173,
+          "banda_aprox_95": 0.14901604056886228
+        },
+        {
+          "lag_meses": 2,
+          "correlacao": -0.13974385381866244,
+          "n_pares": 172,
+          "banda_aprox_95": 0.14944859892595258
+        },
+        {
+          "lag_meses": 3,
+          "correlacao": 0.00996636340250272,
+          "n_pares": 171,
+          "banda_aprox_95": 0.14988494612876702
+        },
+        {
+          "lag_meses": 4,
+          "correlacao": -0.032122667859189616,
+          "n_pares": 170,
+          "banda_aprox_95": 0.1503251378140846
+        },
+        {
+          "lag_meses": 5,
+          "correlacao": 0.2377878241291341,
+          "n_pares": 169,
+          "banda_aprox_95": 0.15076923076923077
+        },
+        {
+          "lag_meses": 6,
+          "correlacao": -0.24718662681686576,
+          "n_pares": 168,
+          "banda_aprox_95": 0.15121728296285006
+        },
+        {
+          "lag_meses": 7,
+          "correlacao": 0.08847864409380476,
+          "n_pares": 167,
+          "banda_aprox_95": 0.1516693535766908
+        },
+        {
+          "lag_meses": 8,
+          "correlacao": -0.16218661701548126,
+          "n_pares": 166,
+          "banda_aprox_95": 0.15212550303844122
+        },
+        {
+          "lag_meses": 9,
+          "correlacao": 0.07965003608776518,
+          "n_pares": 165,
+          "banda_aprox_95": 0.1525857930556585
+        },
+        {
+          "lag_meses": 10,
+          "correlacao": 0.08503870994539814,
+          "n_pares": 164,
+          "banda_aprox_95": 0.15305028665083395
+        },
+        {
+          "lag_meses": 11,
+          "correlacao": -0.06463136910204748,
+          "n_pares": 163,
+          "banda_aprox_95": 0.15351904819763965
+        },
+        {
+          "lag_meses": 12,
+          "correlacao": -0.09370341409281734,
+          "n_pares": 162,
+          "banda_aprox_95": 0.15399214345840367
+        },
+        {
+          "lag_meses": 13,
+          "correlacao": -0.01606857427305853,
+          "n_pares": 161,
+          "banda_aprox_95": 0.15446963962286372
+        },
+        {
+          "lag_meses": 14,
+          "correlacao": -0.10101763800648941,
+          "n_pares": 160,
+          "banda_aprox_95": 0.1549516053482506
+        },
+        {
+          "lag_meses": 15,
+          "correlacao": 0.12987558521535872,
+          "n_pares": 159,
+          "banda_aprox_95": 0.15543811080075626
+        },
+        {
+          "lag_meses": 16,
+          "correlacao": -0.034117197145616326,
+          "n_pares": 158,
+          "banda_aprox_95": 0.15592922769844308
+        },
+        {
+          "lag_meses": 17,
+          "correlacao": 0.23270204094684951,
+          "n_pares": 157,
+          "banda_aprox_95": 0.15642502935565394
+        },
+        {
+          "lag_meses": 18,
+          "correlacao": -0.14759468398304193,
+          "n_pares": 156,
+          "banda_aprox_95": 0.15692559072898538
+        },
+        {
+          "lag_meses": 19,
+          "correlacao": -0.05913773666668857,
+          "n_pares": 155,
+          "banda_aprox_95": 0.15743098846488976
+        },
+        {
+          "lag_meses": 20,
+          "correlacao": 0.03954564479232411,
+          "n_pares": 154,
+          "banda_aprox_95": 0.15794130094897454
+        },
+        {
+          "lag_meses": 21,
+          "correlacao": 0.02256670266724159,
+          "n_pares": 153,
+          "banda_aprox_95": 0.15845660835707087
+        },
+        {
+          "lag_meses": 22,
+          "correlacao": 0.027821308662918254,
+          "n_pares": 152,
+          "banda_aprox_95": 0.1589769927081473
+        },
+        {
+          "lag_meses": 23,
+          "correlacao": 0.054087001880761355,
+          "n_pares": 151,
+          "banda_aprox_95": 0.15950253791914726
+        },
+        {
+          "lag_meses": 24,
+          "correlacao": -0.16599777636418897,
+          "n_pares": 150,
+          "banda_aprox_95": 0.1600333298618343
+        }
+      ],
+      "aviso": "Banda aproximada; múltiplos lags exigem cautela contra seleção do pico."
+    },
+    "gap_para_inad_pj": {
+      "ar_lags_x": 12,
+      "n_obs": 186,
+      "interpretacao_lag": "lag positivo: x antecede y",
+      "pico_absoluto": {
+        "lag_meses": 5,
+        "correlacao": 0.22127869194721334,
+        "n_pares": 169,
+        "banda_aprox_95": 0.15076923076923077
+      },
+      "correlacoes": [
+        {
+          "lag_meses": -24,
+          "correlacao": 0.019166275083460176,
+          "n_pares": 150,
+          "banda_aprox_95": 0.1600333298618343
+        },
+        {
+          "lag_meses": -23,
+          "correlacao": -0.06157730014800786,
+          "n_pares": 151,
+          "banda_aprox_95": 0.15950253791914726
+        },
+        {
+          "lag_meses": -22,
+          "correlacao": -0.06008069608227944,
+          "n_pares": 152,
+          "banda_aprox_95": 0.1589769927081473
+        },
+        {
+          "lag_meses": -21,
+          "correlacao": -0.12495128254041735,
+          "n_pares": 153,
+          "banda_aprox_95": 0.15845660835707087
+        },
+        {
+          "lag_meses": -20,
+          "correlacao": 0.02092707402853795,
+          "n_pares": 154,
+          "banda_aprox_95": 0.15794130094897454
+        },
+        {
+          "lag_meses": -19,
+          "correlacao": 0.21472185099417224,
+          "n_pares": 155,
+          "banda_aprox_95": 0.15743098846488976
+        },
+        {
+          "lag_meses": -18,
+          "correlacao": 0.07388432747961382,
+          "n_pares": 156,
+          "banda_aprox_95": 0.15692559072898538
+        },
+        {
+          "lag_meses": -17,
+          "correlacao": -0.09271216607880435,
+          "n_pares": 157,
+          "banda_aprox_95": 0.15642502935565394
+        },
+        {
+          "lag_meses": -16,
+          "correlacao": -0.010214758538996694,
+          "n_pares": 158,
+          "banda_aprox_95": 0.15592922769844308
+        },
+        {
+          "lag_meses": -15,
+          "correlacao": -0.06205094035398945,
+          "n_pares": 159,
+          "banda_aprox_95": 0.15543811080075626
+        },
+        {
+          "lag_meses": -14,
+          "correlacao": 0.07310032463974797,
+          "n_pares": 160,
+          "banda_aprox_95": 0.1549516053482506
+        },
+        {
+          "lag_meses": -13,
+          "correlacao": 0.019155253959750564,
+          "n_pares": 161,
+          "banda_aprox_95": 0.15446963962286372
+        },
+        {
+          "lag_meses": -12,
+          "correlacao": -0.095649390133516,
+          "n_pares": 162,
+          "banda_aprox_95": 0.15399214345840367
+        },
+        {
+          "lag_meses": -11,
+          "correlacao": -0.06868668780531645,
+          "n_pares": 163,
+          "banda_aprox_95": 0.15351904819763965
+        },
+        {
+          "lag_meses": -10,
+          "correlacao": -0.0926323450359873,
+          "n_pares": 164,
+          "banda_aprox_95": 0.15305028665083395
+        },
+        {
+          "lag_meses": -9,
+          "correlacao": -0.029305074807446704,
+          "n_pares": 165,
+          "banda_aprox_95": 0.1525857930556585
+        },
+        {
+          "lag_meses": -8,
+          "correlacao": 0.055888648261806756,
+          "n_pares": 166,
+          "banda_aprox_95": 0.15212550303844122
+        },
+        {
+          "lag_meses": -7,
+          "correlacao": 0.19720801721879888,
+          "n_pares": 167,
+          "banda_aprox_95": 0.1516693535766908
+        },
+        {
+          "lag_meses": -6,
+          "correlacao": 0.02264846080686789,
+          "n_pares": 168,
+          "banda_aprox_95": 0.15121728296285006
+        },
+        {
+          "lag_meses": -5,
+          "correlacao": -0.06695837340338742,
+          "n_pares": 169,
+          "banda_aprox_95": 0.15076923076923077
+        },
+        {
+          "lag_meses": -4,
+          "correlacao": -0.06505844793391197,
+          "n_pares": 170,
+          "banda_aprox_95": 0.1503251378140846
+        },
+        {
+          "lag_meses": -3,
+          "correlacao": -0.006031272756241156,
+          "n_pares": 171,
+          "banda_aprox_95": 0.14988494612876702
+        },
+        {
+          "lag_meses": -2,
+          "correlacao": 0.0020995119418084,
+          "n_pares": 172,
+          "banda_aprox_95": 0.14944859892595258
+        },
+        {
+          "lag_meses": -1,
+          "correlacao": -0.005168281848059719,
+          "n_pares": 173,
+          "banda_aprox_95": 0.14901604056886228
+        },
+        {
+          "lag_meses": 0,
+          "correlacao": -0.18036286443996483,
+          "n_pares": 174,
+          "banda_aprox_95": 0.14858721654146506
+        },
+        {
+          "lag_meses": 1,
+          "correlacao": -0.09249386706302101,
+          "n_pares": 173,
+          "banda_aprox_95": 0.14901604056886228
+        },
+        {
+          "lag_meses": 2,
+          "correlacao": -0.17253813231904858,
+          "n_pares": 172,
+          "banda_aprox_95": 0.14944859892595258
+        },
+        {
+          "lag_meses": 3,
+          "correlacao": 0.012731403194651792,
+          "n_pares": 171,
+          "banda_aprox_95": 0.14988494612876702
+        },
+        {
+          "lag_meses": 4,
+          "correlacao": -0.06765534283350694,
+          "n_pares": 170,
+          "banda_aprox_95": 0.1503251378140846
+        },
+        {
+          "lag_meses": 5,
+          "correlacao": 0.22127869194721334,
+          "n_pares": 169,
+          "banda_aprox_95": 0.15076923076923077
+        },
+        {
+          "lag_meses": 6,
+          "correlacao": -0.12534717053214126,
+          "n_pares": 168,
+          "banda_aprox_95": 0.15121728296285006
+        },
+        {
+          "lag_meses": 7,
+          "correlacao": -0.022296410894973834,
+          "n_pares": 167,
+          "banda_aprox_95": 0.1516693535766908
+        },
+        {
+          "lag_meses": 8,
+          "correlacao": -0.06904570438065068,
+          "n_pares": 166,
+          "banda_aprox_95": 0.15212550303844122
+        },
+        {
+          "lag_meses": 9,
+          "correlacao": -0.04956031998973152,
+          "n_pares": 165,
+          "banda_aprox_95": 0.1525857930556585
+        },
+        {
+          "lag_meses": 10,
+          "correlacao": 0.12609738297933565,
+          "n_pares": 164,
+          "banda_aprox_95": 0.15305028665083395
+        },
+        {
+          "lag_meses": 11,
+          "correlacao": -0.0333473357213437,
+          "n_pares": 163,
+          "banda_aprox_95": 0.15351904819763965
+        },
+        {
+          "lag_meses": 12,
+          "correlacao": -0.12701475591630393,
+          "n_pares": 162,
+          "banda_aprox_95": 0.15399214345840367
+        },
+        {
+          "lag_meses": 13,
+          "correlacao": 0.0011045063546275757,
+          "n_pares": 161,
+          "banda_aprox_95": 0.15446963962286372
+        },
+        {
+          "lag_meses": 14,
+          "correlacao": -0.13868699803762685,
+          "n_pares": 160,
+          "banda_aprox_95": 0.1549516053482506
+        },
+        {
+          "lag_meses": 15,
+          "correlacao": 0.11718744823111002,
+          "n_pares": 159,
+          "banda_aprox_95": 0.15543811080075626
+        },
+        {
+          "lag_meses": 16,
+          "correlacao": -0.025199816978169774,
+          "n_pares": 158,
+          "banda_aprox_95": 0.15592922769844308
+        },
+        {
+          "lag_meses": 17,
+          "correlacao": 0.18487178936518947,
+          "n_pares": 157,
+          "banda_aprox_95": 0.15642502935565394
+        },
+        {
+          "lag_meses": 18,
+          "correlacao": -0.050352603009394654,
+          "n_pares": 156,
+          "banda_aprox_95": 0.15692559072898538
+        },
+        {
+          "lag_meses": 19,
+          "correlacao": -0.07550846672239633,
+          "n_pares": 155,
+          "banda_aprox_95": 0.15743098846488976
+        },
+        {
+          "lag_meses": 20,
+          "correlacao": 0.03700137328754732,
+          "n_pares": 154,
+          "banda_aprox_95": 0.15794130094897454
+        },
+        {
+          "lag_meses": 21,
+          "correlacao": -0.05230048220782679,
+          "n_pares": 153,
+          "banda_aprox_95": 0.15845660835707087
+        },
+        {
+          "lag_meses": 22,
+          "correlacao": 0.006899216659693177,
+          "n_pares": 152,
+          "banda_aprox_95": 0.1589769927081473
+        },
+        {
+          "lag_meses": 23,
+          "correlacao": 0.014556744006812313,
+          "n_pares": 151,
+          "banda_aprox_95": 0.15950253791914726
+        },
+        {
+          "lag_meses": 24,
+          "correlacao": -0.1105466488352973,
+          "n_pares": 150,
+          "banda_aprox_95": 0.1600333298618343
+        }
+      ],
+      "aviso": "Banda aproximada; múltiplos lags exigem cautela contra seleção do pico."
+    },
+    "gap_para_inad_pf": {
+      "ar_lags_x": 12,
+      "n_obs": 186,
+      "interpretacao_lag": "lag positivo: x antecede y",
+      "pico_absoluto": {
+        "lag_meses": -7,
+        "correlacao": 0.31927016500587757,
+        "n_pares": 167,
+        "banda_aprox_95": 0.1516693535766908
+      },
+      "correlacoes": [
+        {
+          "lag_meses": -24,
+          "correlacao": -0.004224310824720011,
+          "n_pares": 150,
+          "banda_aprox_95": 0.1600333298618343
+        },
+        {
+          "lag_meses": -23,
+          "correlacao": -0.12045805890902576,
+          "n_pares": 151,
+          "banda_aprox_95": 0.15950253791914726
+        },
+        {
+          "lag_meses": -22,
+          "correlacao": -0.04102173545219589,
+          "n_pares": 152,
+          "banda_aprox_95": 0.1589769927081473
+        },
+        {
+          "lag_meses": -21,
+          "correlacao": -0.01943982538692117,
+          "n_pares": 153,
+          "banda_aprox_95": 0.15845660835707087
+        },
+        {
+          "lag_meses": -20,
+          "correlacao": -0.04390715810786768,
+          "n_pares": 154,
+          "banda_aprox_95": 0.15794130094897454
+        },
+        {
+          "lag_meses": -19,
+          "correlacao": 0.31128305315699295,
+          "n_pares": 155,
+          "banda_aprox_95": 0.15743098846488976
+        },
+        {
+          "lag_meses": -18,
+          "correlacao": -0.17394117274550677,
+          "n_pares": 156,
+          "banda_aprox_95": 0.15692559072898538
+        },
+        {
+          "lag_meses": -17,
+          "correlacao": 0.0663453618942828,
+          "n_pares": 157,
+          "banda_aprox_95": 0.15642502935565394
+        },
+        {
+          "lag_meses": -16,
+          "correlacao": -0.15460051340992298,
+          "n_pares": 158,
+          "banda_aprox_95": 0.15592922769844308
+        },
+        {
+          "lag_meses": -15,
+          "correlacao": 0.07243172535851906,
+          "n_pares": 159,
+          "banda_aprox_95": 0.15543811080075626
+        },
+        {
+          "lag_meses": -14,
+          "correlacao": -0.05948209101874468,
+          "n_pares": 160,
+          "banda_aprox_95": 0.1549516053482506
+        },
+        {
+          "lag_meses": -13,
+          "correlacao": -0.07139836977799406,
+          "n_pares": 161,
+          "banda_aprox_95": 0.15446963962286372
+        },
+        {
+          "lag_meses": -12,
+          "correlacao": -0.18182061215454012,
+          "n_pares": 162,
+          "banda_aprox_95": 0.15399214345840367
+        },
+        {
+          "lag_meses": -11,
+          "correlacao": 0.00045632392867805797,
+          "n_pares": 163,
+          "banda_aprox_95": 0.15351904819763965
+        },
+        {
+          "lag_meses": -10,
+          "correlacao": -0.08617709394100959,
+          "n_pares": 164,
+          "banda_aprox_95": 0.15305028665083395
+        },
+        {
+          "lag_meses": -9,
+          "correlacao": 0.10095230192198182,
+          "n_pares": 165,
+          "banda_aprox_95": 0.1525857930556585
+        },
+        {
+          "lag_meses": -8,
+          "correlacao": -0.0060385347191526904,
+          "n_pares": 166,
+          "banda_aprox_95": 0.15212550303844122
+        },
+        {
+          "lag_meses": -7,
+          "correlacao": 0.31927016500587757,
+          "n_pares": 167,
+          "banda_aprox_95": 0.1516693535766908
+        },
+        {
+          "lag_meses": -6,
+          "correlacao": -0.15097208582052035,
+          "n_pares": 168,
+          "banda_aprox_95": 0.15121728296285006
+        },
+        {
+          "lag_meses": -5,
+          "correlacao": 0.08907559781141354,
+          "n_pares": 169,
+          "banda_aprox_95": 0.15076923076923077
+        },
+        {
+          "lag_meses": -4,
+          "correlacao": -0.16472593047283923,
+          "n_pares": 170,
+          "banda_aprox_95": 0.1503251378140846
+        },
+        {
+          "lag_meses": -3,
+          "correlacao": 0.15535954457316717,
+          "n_pares": 171,
+          "banda_aprox_95": 0.14988494612876702
+        },
+        {
+          "lag_meses": -2,
+          "correlacao": -0.1739670379081015,
+          "n_pares": 172,
+          "banda_aprox_95": 0.14944859892595258
+        },
+        {
+          "lag_meses": -1,
+          "correlacao": 0.07241673826478208,
+          "n_pares": 173,
+          "banda_aprox_95": 0.14901604056886228
+        },
+        {
+          "lag_meses": 0,
+          "correlacao": -0.11106796707649672,
+          "n_pares": 174,
+          "banda_aprox_95": 0.14858721654146506
+        },
+        {
+          "lag_meses": 1,
+          "correlacao": -0.038710812203714175,
+          "n_pares": 173,
+          "banda_aprox_95": 0.14901604056886228
+        },
+        {
+          "lag_meses": 2,
+          "correlacao": -0.054572465667054676,
+          "n_pares": 172,
+          "banda_aprox_95": 0.14944859892595258
+        },
+        {
+          "lag_meses": 3,
+          "correlacao": -0.0036914200120861185,
+          "n_pares": 171,
+          "banda_aprox_95": 0.14988494612876702
+        },
+        {
+          "lag_meses": 4,
+          "correlacao": 0.0011094720171029185,
+          "n_pares": 170,
+          "banda_aprox_95": 0.1503251378140846
+        },
+        {
+          "lag_meses": 5,
+          "correlacao": 0.20970250022207743,
+          "n_pares": 169,
+          "banda_aprox_95": 0.15076923076923077
+        },
+        {
+          "lag_meses": 6,
+          "correlacao": -0.30940420784527317,
+          "n_pares": 168,
+          "banda_aprox_95": 0.15121728296285006
+        },
+        {
+          "lag_meses": 7,
+          "correlacao": 0.17621089023130299,
+          "n_pares": 167,
+          "banda_aprox_95": 0.1516693535766908
+        },
+        {
+          "lag_meses": 8,
+          "correlacao": -0.21410248094342585,
+          "n_pares": 166,
+          "banda_aprox_95": 0.15212550303844122
+        },
+        {
+          "lag_meses": 9,
+          "correlacao": 0.1827982865019558,
+          "n_pares": 165,
+          "banda_aprox_95": 0.1525857930556585
+        },
+        {
+          "lag_meses": 10,
+          "correlacao": 0.014430967051947892,
+          "n_pares": 164,
+          "banda_aprox_95": 0.15305028665083395
+        },
+        {
+          "lag_meses": 11,
+          "correlacao": -0.07977925158559776,
+          "n_pares": 163,
+          "banda_aprox_95": 0.15351904819763965
+        },
+        {
+          "lag_meses": 12,
+          "correlacao": -0.026711202381792,
+          "n_pares": 162,
+          "banda_aprox_95": 0.15399214345840367
+        },
+        {
+          "lag_meses": 13,
+          "correlacao": -0.03866979320643657,
+          "n_pares": 161,
+          "banda_aprox_95": 0.15446963962286372
+        },
+        {
+          "lag_meses": 14,
+          "correlacao": -0.022306507943026875,
+          "n_pares": 160,
+          "banda_aprox_95": 0.1549516053482506
+        },
+        {
+          "lag_meses": 15,
+          "correlacao": 0.07673418933261499,
+          "n_pares": 159,
+          "banda_aprox_95": 0.15543811080075626
+        },
+        {
+          "lag_meses": 16,
+          "correlacao": -0.026256331975723274,
+          "n_pares": 158,
+          "banda_aprox_95": 0.15592922769844308
+        },
+        {
+          "lag_meses": 17,
+          "correlacao": 0.21307722520608274,
+          "n_pares": 157,
+          "banda_aprox_95": 0.15642502935565394
+        },
+        {
+          "lag_meses": 18,
+          "correlacao": -0.20926567576701396,
+          "n_pares": 156,
+          "banda_aprox_95": 0.15692559072898538
+        },
+        {
+          "lag_meses": 19,
+          "correlacao": -0.0008541465387930715,
+          "n_pares": 155,
+          "banda_aprox_95": 0.15743098846488976
+        },
+        {
+          "lag_meses": 20,
+          "correlacao": -0.0009809368134727507,
+          "n_pares": 154,
+          "banda_aprox_95": 0.15794130094897454
+        },
+        {
+          "lag_meses": 21,
+          "correlacao": 0.11141419406887582,
+          "n_pares": 153,
+          "banda_aprox_95": 0.15845660835707087
+        },
+        {
+          "lag_meses": 22,
+          "correlacao": 0.013067015708825964,
+          "n_pares": 152,
+          "banda_aprox_95": 0.1589769927081473
+        },
+        {
+          "lag_meses": 23,
+          "correlacao": 0.07521428640860706,
+          "n_pares": 151,
+          "banda_aprox_95": 0.15950253791914726
+        },
+        {
+          "lag_meses": 24,
+          "correlacao": -0.1617690199178775,
+          "n_pares": 150,
+          "banda_aprox_95": 0.1600333298618343
+        }
+      ],
+      "aviso": "Banda aproximada; múltiplos lags exigem cautela contra seleção do pico."
+    }
+  },
+  "projecoes_locais": [
+    {
+      "horizonte_meses": 3,
+      "n_obs": 159,
+      "inicio": "2013-03-01",
+      "fim_origem": "2026-05-01",
+      "coef_gap_pp": 0.014221357532331023,
+      "erro_padrao_hac": 0.02664029187605211,
+      "ic95": [
+        -0.0379926550823661,
+        0.06643537014702815
+      ],
+      "p_valor_hac": 0.5934599215543077,
+      "r2": 0.1555016205152504
+    },
+    {
+      "horizonte_meses": 6,
+      "n_obs": 156,
+      "inicio": "2013-03-01",
+      "fim_origem": "2026-02-01",
+      "coef_gap_pp": 0.026137273341245448,
+      "erro_padrao_hac": 0.053493983054220845,
+      "ic95": [
+        -0.07870900683462337,
+        0.13098355351711427
+      ],
+      "p_valor_hac": 0.6251234143017997,
+      "r2": 0.214020762865046
+    },
+    {
+      "horizonte_meses": 9,
+      "n_obs": 153,
+      "inicio": "2013-03-01",
+      "fim_origem": "2025-11-01",
+      "coef_gap_pp": 0.021841945527806488,
+      "erro_padrao_hac": 0.0830791711657384,
+      "ic95": [
+        -0.14099023782247933,
+        0.18467412887809231
+      ],
+      "p_valor_hac": 0.7926236536601785,
+      "r2": 0.24620621471822102
+    },
+    {
+      "horizonte_meses": 12,
+      "n_obs": 150,
+      "inicio": "2013-03-01",
+      "fim_origem": "2025-08-01",
+      "coef_gap_pp": 0.010887854503533682,
+      "erro_padrao_hac": 0.10148276992655614,
+      "ic95": [
+        -0.18801471960388086,
+        0.20979042861094824
+      ],
+      "p_valor_hac": 0.9145607302482903,
+      "r2": 0.2611871503356027
+    },
+    {
+      "horizonte_meses": 18,
+      "n_obs": 144,
+      "inicio": "2013-03-01",
+      "fim_origem": "2025-02-01",
+      "coef_gap_pp": -0.029205394235659633,
+      "erro_padrao_hac": 0.09637870040931595,
+      "ic95": [
+        -0.21810417591469466,
+        0.1596933874433754
+      ],
+      "p_valor_hac": 0.7618689233176081,
+      "r2": 0.41461513466776945
+    },
+    {
+      "horizonte_meses": 24,
+      "n_obs": 138,
+      "inicio": "2013-03-01",
+      "fim_origem": "2024-08-01",
+      "coef_gap_pp": 0.005979581081844727,
+      "erro_padrao_hac": 0.07950507012664908,
+      "ic95": [
+        -0.1498474929547188,
+        0.16180665511840828
+      ],
+      "p_valor_hac": 0.9400475804310257,
+      "r2": 0.48810440644182285
+    }
+  ],
+  "var_estacionario": {
+    "variaveis": [
+      "d_credito_1m",
+      "d_inad_total",
+      "selic_real",
+      "d_desemprego"
+    ],
+    "inicio": "2012-04-01",
+    "fim": "2026-08-01",
+    "n_obs": 173,
+    "lag_aic": 12,
+    "lag_bic": 3,
+    "lag_usado": 11,
+    "estavel_raizes_fora_circulo_unitario": true,
+    "menor_modulo_raiz_inversa": 1.015211720897957,
+    "granger_lag_diagnostico": {
+      "gap_credito_para_inad": {
+        "estatistica_f": 1.3852392045134945,
+        "p_valor": 0.1762530160475771
+      },
+      "inad_para_credito": {
+        "estatistica_f": 2.4386885667529965,
+        "p_valor": 0.005786460689645484
+      },
+      "selic_para_credito": {
+        "estatistica_f": 1.0464002474479084,
+        "p_valor": 0.40396940864016606
+      },
+      "selic_para_inad": {
+        "estatistica_f": 0.9086268812099287,
+        "p_valor": 0.5317936143566646
+      },
+      "desemprego_para_inad": {
+        "estatistica_f": 1.6649038109635086,
+        "p_valor": 0.0784673635576697
+      }
+    },
+    "granger_aic_sensibilidade": {
+      "gap_credito_para_inad": {
+        "estatistica_f": 0.996458091860443,
+        "p_valor": 0.45117402402194606
+      },
+      "inad_para_credito": {
+        "estatistica_f": 2.4632383446093162,
+        "p_valor": 0.004019488466295329
+      },
+      "selic_para_credito": {
+        "estatistica_f": 1.1781311918136927,
+        "p_valor": 0.29603092952565324
+      },
+      "selic_para_inad": {
+        "estatistica_f": 1.069857146031854,
+        "p_valor": 0.3838665568350026
+      },
+      "desemprego_para_inad": {
+        "estatistica_f": 1.554520234902492,
+        "p_valor": 0.10189926635002042
+      }
+    },
+    "ljung_box_residuos_12_p_lag_diagnostico": {
+      "d_credito_1m": 0.7916333267555907,
+      "d_inad_total": 0.9961502427813048,
+      "selic_real": 0.13512978507393975,
+      "d_desemprego": 0.5608801424285523
+    },
+    "ljung_box_residuos_12_p_aic": {
+      "d_credito_1m": 0.6150384323117972,
+      "d_inad_total": 0.9991770539817861,
+      "selic_real": 0.3194852098012181,
+      "d_desemprego": 0.1886318031181582
+    },
+    "aviso": "Granger é precedência preditiva, não causalidade estrutural."
+  },
+  "johansen_vecm_gate": {
+    "credito_inad_total": {
+      "variaveis": [
+        "credito_pib",
+        "inad_total"
+      ],
+      "gate_I1_aprovado": false,
+      "estimado": false,
+      "motivo": "Ao menos uma série não passou simultaneamente nos critérios ADF/KPSS de nível e diferença; VECM não forçado."
+    },
+    "credito_inad_pj": {
+      "variaveis": [
+        "credito_pib",
+        "inad_pj"
+      ],
+      "gate_I1_aprovado": false,
+      "estimado": false,
+      "motivo": "Ao menos uma série não passou simultaneamente nos critérios ADF/KPSS de nível e diferença; VECM não forçado."
+    },
+    "credito_inad_pf": {
+      "variaveis": [
+        "credito_pib",
+        "inad_pf"
+      ],
+      "gate_I1_aprovado": false,
+      "estimado": false,
+      "motivo": "Ao menos uma série não passou simultaneamente nos critérios ADF/KPSS de nível e diferença; VECM não forçado."
+    }
+  },
+  "modelos_preditivos_m0_m3": {
+    "M0": {
+      "variaveis": [
+        "gap_pp",
+        "d_credito_12m"
+      ],
+      "alvo": "credito_pib(t+12) - credito_pib(t), p.p.",
+      "n_obs": 150,
+      "inicio": "2013-03-01",
+      "fim_origem": "2025-08-01",
+      "coeficientes": {
+        "const": 0.7568379585077092,
+        "gap_pp": 0.6512668905950326,
+        "d_credito_12m": -0.25988674821403146
+      },
+      "erros_padrao_hac": {
+        "const": 0.5129982529592165,
+        "gap_pp": 0.41033327784488516,
+        "d_credito_12m": 0.3434852700021374
+      },
+      "p_valores_hac": {
+        "const": 0.14012581115164158,
+        "gap_pp": 0.11247512845549892,
+        "d_credito_12m": 0.4492794343319828
+      },
+      "r2_amostra_completa": 0.1765119428430788,
+      "vif": {
+        "gap_pp": 3.1347248412990703,
+        "d_credito_12m": 3.1347248412990703
+      },
+      "validacao_temporal": {
+        "embargo_meses": 12,
+        "n_previsoes": 78,
+        "inicio": "2019-03-01",
+        "fim": "2025-08-01",
+        "rmse": 3.2786030396927486,
+        "mae": 2.370246863269404,
+        "rmse_ingenuo_zero": 2.1033520255986016,
+        "mae_ingenuo_zero": 1.524615384615385,
+        "correlacao_previsao_realizado": -0.3137160818443766
+      }
+    },
+    "M1": {
+      "variaveis": [
+        "gap_pp",
+        "d_credito_12m",
+        "selic_real"
+      ],
+      "alvo": "credito_pib(t+12) - credito_pib(t), p.p.",
+      "n_obs": 150,
+      "inicio": "2013-03-01",
+      "fim_origem": "2025-08-01",
+      "coeficientes": {
+        "const": 0.6136954662801626,
+        "gap_pp": 0.7228286208866911,
+        "d_credito_12m": -0.2824410369927943,
+        "selic_real": 0.04919793954169865
+      },
+      "erros_padrao_hac": {
+        "const": 0.5776401308054882,
+        "gap_pp": 0.47082967351321414,
+        "d_credito_12m": 0.3652122191202566,
+        "selic_real": 0.06909718622200356
+      },
+      "p_valores_hac": {
+        "const": 0.28804581356626713,
+        "gap_pp": 0.12472902037683581,
+        "d_credito_12m": 0.4393085210886869,
+        "selic_real": 0.47645811781729985
+      },
+      "r2_amostra_completa": 0.18075690199402472,
+      "vif": {
+        "gap_pp": 4.203013696875737,
+        "d_credito_12m": 3.2618142099698733,
+        "selic_real": 1.5872429500017207
+      },
+      "validacao_temporal": {
+        "embargo_meses": 12,
+        "n_previsoes": 78,
+        "inicio": "2019-03-01",
+        "fim": "2025-08-01",
+        "rmse": 3.4222606704411795,
+        "mae": 2.570534078555402,
+        "rmse_ingenuo_zero": 2.1033520255986016,
+        "mae_ingenuo_zero": 1.524615384615385,
+        "correlacao_previsao_realizado": -0.31234795089170597
+      }
+    },
+    "M2": {
+      "variaveis": [
+        "gap_pp",
+        "d_credito_12m",
+        "selic_real",
+        "ipca_12m"
+      ],
+      "alvo": "credito_pib(t+12) - credito_pib(t), p.p.",
+      "n_obs": 150,
+      "inicio": "2013-03-01",
+      "fim_origem": "2025-08-01",
+      "coeficientes": {
+        "const": 2.8388658258940986,
+        "gap_pp": 0.5151427702720344,
+        "d_credito_12m": -0.13182845888545536,
+        "selic_real": -0.05009213951348347,
+        "ipca_12m": -0.3424235626514727
+      },
+      "erros_padrao_hac": {
+        "const": 1.1404348513515261,
+        "gap_pp": 0.3283982047312237,
+        "d_credito_12m": 0.32603283864361415,
+        "selic_real": 0.06635184561923103,
+        "ipca_12m": 0.16117336419077197
+      },
+      "p_valores_hac": {
+        "const": 0.012800079855762297,
+        "gap_pp": 0.11672885739012809,
+        "d_credito_12m": 0.6859619462119069,
+        "selic_real": 0.4502806685291707,
+        "ipca_12m": 0.03362278486657858
+      },
+      "r2_amostra_completa": 0.33576499477237176,
+      "vif": {
+        "gap_pp": 4.4494246417352965,
+        "d_credito_12m": 3.417014517243613,
+        "selic_real": 1.764286632154051,
+        "ipca_12m": 1.1413696806687692
+      },
+      "validacao_temporal": {
+        "embargo_meses": 12,
+        "n_previsoes": 78,
+        "inicio": "2019-03-01",
+        "fim": "2025-08-01",
+        "rmse": 3.508776768402757,
+        "mae": 2.5420690276050073,
+        "rmse_ingenuo_zero": 2.1033520255986016,
+        "mae_ingenuo_zero": 1.524615384615385,
+        "correlacao_previsao_realizado": 0.061035954876634546
+      }
+    },
+    "M3": {
+      "variaveis": [
+        "gap_pp",
+        "d_credito_12m",
+        "selic_real",
+        "ipca_12m",
+        "d_desemprego_12m",
+        "inad_total",
+        "d_endividamento_12m"
+      ],
+      "alvo": "credito_pib(t+12) - credito_pib(t), p.p.",
+      "n_obs": 150,
+      "inicio": "2013-03-01",
+      "fim_origem": "2025-08-01",
+      "coeficientes": {
+        "const": 4.755906335244291,
+        "gap_pp": -0.15095372873685933,
+        "d_credito_12m": 0.29341209359047715,
+        "selic_real": 0.011943729843785687,
+        "ipca_12m": -0.6259623030440845,
+        "d_desemprego_12m": -0.28960354527443927,
+        "inad_total": -0.4295704228427145,
+        "d_endividamento_12m": 0.4867358797446743
+      },
+      "erros_padrao_hac": {
+        "const": 3.799463686575762,
+        "gap_pp": 0.3142226372433777,
+        "d_credito_12m": 0.1374546770394464,
+        "selic_real": 0.08886251294748582,
+        "ipca_12m": 0.1356633049350325,
+        "d_desemprego_12m": 0.14952074758989894,
+        "inad_total": 1.260032513314913,
+        "d_endividamento_12m": 0.19605035483848735
+      },
+      "p_valores_hac": {
+        "const": 0.21066791399953433,
+        "gap_pp": 0.6309403385894786,
+        "d_credito_12m": 0.03279290049056708,
+        "selic_real": 0.8930808706480368,
+        "ipca_12m": 3.948268674047551e-06,
+        "d_desemprego_12m": 0.052760177575947365,
+        "inad_total": 0.7331637253023164,
+        "d_endividamento_12m": 0.013038774241701452
+      },
+      "r2_amostra_completa": 0.6468000240980769,
+      "vif": {
+        "gap_pp": 5.829624913956822,
+        "d_credito_12m": 4.2701911423304955,
+        "selic_real": 5.254696095172748,
+        "ipca_12m": 2.002791682392052,
+        "d_desemprego_12m": 2.6449140448187944,
+        "inad_total": 4.717072624254418,
+        "d_endividamento_12m": 5.248407910571393
+      },
+      "validacao_temporal": {
+        "embargo_meses": 12,
+        "n_previsoes": 78,
+        "inicio": "2019-03-01",
+        "fim": "2025-08-01",
+        "rmse": 4.527605148813461,
+        "mae": 3.5239453236940252,
+        "rmse_ingenuo_zero": 2.1033520255986016,
+        "mae_ingenuo_zero": 1.524615384615385,
+        "correlacao_previsao_realizado": -0.5659683079408893
+      }
+    }
+  },
+  "logit_firth": {
+    "especificacao_pre_especificada": [
+      "gap_pp",
+      "selic_real",
+      "d_desemprego_12m",
+      "inad_total"
+    ],
+    "alvo": "recessão Codace em t+12 meses",
+    "sem_pesos_de_classe": true,
+    "sem_gap_ao_quadrado": true,
+    "sem_busca_de_especificacao": true,
+    "n_obs": 150,
+    "inicio": "2013-03-01",
+    "fim_origem": "2025-08-01",
+    "positivos_amostra_completa": 37,
+    "coeficientes_padronizados": {
+      "intercepto": -1.2741073027705652,
+      "gap_pp": -1.035056786001235,
+      "selic_real": 0.7256631489338379,
+      "d_desemprego_12m": 0.49233847717848567,
+      "inad_total": -1.7650693251961236
+    },
+    "erros_padrao_aprox": {
+      "intercepto": 0.215752468954551,
+      "gap_pp": 0.30648046626911396,
+      "selic_real": 0.34703837073018046,
+      "d_desemprego_12m": 0.2183234991804316,
+      "inad_total": 0.4220895761886408
+    },
+    "metricas_amostra_completa": {
+      "n": 150,
+      "positivos": 37,
+      "negativos": 113,
+      "taxa_base": 0.24666666666666667,
+      "auc": 0.7871322650083712,
+      "brier": 0.14175397423454394,
+      "brier_taxa_base": 0.1858222222222222,
+      "log_loss": 0.45917669118460774
+    },
+    "walk_forward": {
+      "embargo_meses": 12,
+      "inicio": "2018-03-01",
+      "fim": "2025-08-01",
+      "n": 90,
+      "positivos": 4,
+      "negativos": 86,
+      "taxa_base": 0.044444444444444446,
+      "auc": 0.6686046511627907,
+      "brier": 0.5831951671199272,
+      "brier_taxa_base": 0.04246913580246912,
+      "log_loss": 2.3186795025648146
+    },
+    "leave_one_recession_out": [
+      {
+        "recessao": "2014-2016",
+        "estimavel": true,
+        "n_origens_teste": 33,
+        "probabilidade_media": 0.06085662666937673,
+        "probabilidade_maxima": 0.08211051463060551
+      },
+      {
+        "recessao": "2020",
+        "estimavel": true,
+        "n_origens_teste": 4,
+        "probabilidade_media": 0.2314868887574847,
+        "probabilidade_maxima": 0.28537413935755973
+      }
+    ],
+    "aviso": "Meses positivos são sobrepostos e pertencem a poucos episódios; AUC mensal não equivale a validação por recessões independentes."
+  },
+  "interpretacao": [
+    "Extensões são associações dinâmicas e exercícios preditivos, não identificação causal.",
+    "VECM só aparece se o gate de integração e o posto sustentarem a estimação.",
+    "Logit usa poucos episódios recessivos; métricas mensais têm dependência forte."
+  ]
+}

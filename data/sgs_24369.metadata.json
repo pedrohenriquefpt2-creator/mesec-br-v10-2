@@ -1,0 +1,8 @@
+{
+  "codigo_sgs": 24369,
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01%2F03%2F2012&dataFinal=01%2F08%2F2026",
+  "inicio_solicitado": "2012-03-01",
+  "fim_solicitado": "2026-08-01",
+  "extraido_em": "2026-12-31T15:00:55.924150-03:00",
+  "arquivo_cache": "data/sgs_24369.csv"
+}

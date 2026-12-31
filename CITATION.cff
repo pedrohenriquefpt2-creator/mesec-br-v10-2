@@ -1,18 +1,11 @@
 cff-version: 1.2.0
-message: "Se você utilizar este código, cite-o conforme os metadados abaixo."
-title: "MESEC-BR — Modelo Estocástico Simplificado da Expansão do Crédito e a Ocorrência de Crises Econômicas no Brasil"
-version: "10.2"
-date-released: "2026-12-31"
-repository-code: "https://github.com/pedrohenriquefpt2-creator/mesec-br-v10-2"
+message: "Se utilizar este código, cite-o conforme abaixo."
+title: "MESEC-BR v11.0.0 — Modelo Estocástico Simplificado da Expansão do Crédito e a Ocorrência de Crises Econômicas no Brasil"
+type: software
 authors:
   - family-names: "Soares"
     given-names: "Pedro Henrique Almeida"
-    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia do Ceará — Campus Canindé"
-abstract: "Pipeline em Python/Jupyter Notebook para estimação de tendência linear do crédito/PIB, cálculo do credit-to-GDP gap, calibração de limiares em recessões Codace, simulações bootstrap e projeção ensemble para dezembro de 2027."
-keywords:
-  - crédito
-  - crises econômicas
-  - credit-to-GDP gap
-  - filtro Hodrick-Prescott
-  - bootstrap
-  - Brasil
+version: "11.0.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/pedrohenriquefpt2-creator/mesec-br-v10-2"
+abstract: "Código corrigido do MESEC-BR: gap de crédito em pontos percentuais, filtro HP one-sided com burn-in, métricas coerentes, validação temporal, tendência HAC, bootstrap AR(1), ensemble por mistura de trajetórias e extensões redesenhadas."

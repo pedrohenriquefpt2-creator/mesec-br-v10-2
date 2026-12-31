@@ -1,0 +1,8 @@
+{
+  "codigo_sgs": 29034,
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados?formato=json&dataInicial=01%2F01%2F2011&dataFinal=01%2F08%2F2026",
+  "inicio_solicitado": "2011-01-01",
+  "fim_solicitado": "2026-08-01",
+  "extraido_em": "2026-12-31T15:00:58.197959-03:00",
+  "arquivo_cache": "data/sgs_29034.csv"
+}

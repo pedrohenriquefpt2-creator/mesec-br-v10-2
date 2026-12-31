@@ -1,0 +1,1395 @@
+{
+  "versao": "11.0.0-dev",
+  "config": {
+    "sample_end": "2026-08-01",
+    "projection_end": "2027-12-01",
+    "trend_start": "2004-01-01",
+    "trend_end": "2019-12-01",
+    "monthly_lambda": 129600.0,
+    "monthly_lambdas_sensitivity": [
+      1600.0,
+      129600.0,
+      32400000.0
+    ],
+    "quarterly_lambda": 400000.0,
+    "monthly_min_obs": 60,
+    "quarterly_min_obs": 20,
+    "warning_window_months": 24,
+    "warning_window_quarters": 8,
+    "threshold_grid_pp": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5,
+      4.75,
+      5.0,
+      5.25,
+      5.5,
+      5.75,
+      6.0,
+      6.25,
+      6.5,
+      6.75,
+      7.0,
+      7.25,
+      7.5,
+      7.75,
+      8.0,
+      8.25,
+      8.5,
+      8.75,
+      9.0,
+      9.25,
+      9.5,
+      9.75,
+      10.0
+    ],
+    "n_simulations": 5000,
+    "seed": 42,
+    "data_dir": "data",
+    "output_dir": "output"
+  },
+  "validacao_dados": {
+    "series": {
+      "20622": {
+        "codigo_sgs": 20622,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20622/dados?formato=json&dataInicial=01%2F07%2F1995&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "1995-07-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:37.460341-03:00",
+        "arquivo_cache": "data/sgs_20622.csv",
+        "sha256_cache": "9b2b7319be0c1681085bcd611f87b739051800bd3beeb18c9950a22c0cc59280",
+        "n_obs": 374,
+        "inicio": "1995-07-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": []
+      },
+      "20539": {
+        "codigo_sgs": 20539,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados?formato=json&dataInicial=01%2F02%2F2003&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2003-02-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:38.854330-03:00",
+        "arquivo_cache": "data/sgs_20539.csv",
+        "sha256_cache": "76f022f2d98bfb506dcd4c1c5bbd5a5242aa1fe0415a8498f91afd102003aa3e",
+        "n_obs": 283,
+        "inicio": "2003-02-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": []
+      },
+      "4382": {
+        "codigo_sgs": 4382,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01%2F02%2F2003&dataFinal=01%2F08%2F2026",
+        "inicio_solicitado": "2003-02-01",
+        "fim_solicitado": "2026-08-01",
+        "extraido_em": "2026-12-31T15:00:40.707887-03:00",
+        "arquivo_cache": "data/sgs_4382.csv",
+        "sha256_cache": "3ebe09be301cfd942c59f3f935824cb8dec633c4050a37cd92687ab35efdc702",
+        "n_obs": 283,
+        "inicio": "2003-02-01",
+        "fim": "2026-08-01",
+        "meses_faltantes": []
+      }
+    },
+    "contrato_20539_4382_vs_20622": {
+      "n_obs": 283,
+      "inicio": "2003-02-01",
+      "fim": "2026-08-01",
+      "diferenca_media_pp": -7.792642322985012e-05,
+      "diferenca_media_absoluta_pp": 0.0024140253329203625,
+      "diferenca_maxima_absoluta_pp": 0.004993452656670172,
+      "tolerancia_pp": 0.03,
+      "aprovado_tolerancia_003": true
+    },
+    "ultimo_valor_20622": {
+      "data": "2026-08-01",
+      "credito_pib_percent": 55.24
+    }
+  },
+  "estado_atual": {
+    "data": "2026-08-01",
+    "credito_pib_percent": 55.24,
+    "tendencia_hp_mensal_1s": 55.691546548168176,
+    "gap_mensal_pp_1s": -0.4515465481681744,
+    "gap_mensal_relativo_percent_1s": -0.8107990820072257,
+    "gap_trimestral_pp_1s": -1.2970692888247655,
+    "data_trimestral": "2026-06-01"
+  },
+  "sensibilidade_lambda_mensal": {
+    "1600": {
+      "gap_atual_pp": -0.31765045457088803,
+      "tendencia_atual": 55.55765045457089,
+      "limiar_2pp": {
+        "limiar_pp": 2.0,
+        "frequencia": "M",
+        "janela_periodos": 24,
+        "n_periodos_avaliacao": 228,
+        "inicio_avaliacao": "2001-03-01",
+        "fim_avaliacao": "2020-02-01",
+        "tp": 0,
+        "fp": 0,
+        "fn": 96,
+        "tn": 132,
+        "precisao_periodo": NaN,
+        "sensibilidade_periodo": 0.0,
+        "especificidade_periodo": 1.0,
+        "youden_periodo": 0.0,
+        "f1_periodo": NaN,
+        "f2_periodo": NaN,
+        "taxa_base_janelas": 0.42105263157894735,
+        "proporcao_periodos_em_alerta": 0.0,
+        "recall_eventos_janelas_completas": 0.0,
+        "eventos_completos": 4,
+        "eventos_sinalizados_completos": 0,
+        "episodios_alerta": 0,
+        "episodios_falsos": 0,
+        "eventos": [
+          {
+            "recessao": "1998-1999",
+            "inicio": "1998-11-01",
+            "fim": "1999-03-01",
+            "janela_completa": false,
+            "periodos_janela_observados": 0,
+            "gap_maximo_pp": null,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2001",
+            "inicio": "2001-03-01",
+            "fim": "2001-12-01",
+            "janela_completa": false,
+            "periodos_janela_observados": 9,
+            "gap_maximo_pp": 0.647835187524052,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2003",
+            "inicio": "2003-06-01",
+            "fim": "2003-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 1.025090930286634,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2008-2009",
+            "inicio": "2008-10-01",
+            "fim": "2009-03-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 1.0325071338882665,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2014-2016",
+            "inicio": "2014-04-01",
+            "fim": "2016-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 0.6663907313440731,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2020",
+            "inicio": "2020-03-01",
+            "fim": "2020-06-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 1.1290202330563872,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          }
+        ],
+        "episodios": []
+      },
+      "melhor_youden_na_grade": {
+        "limiar_pp": 0.25,
+        "youden": 0.16761363636363646
+      }
+    },
+    "129600": {
+      "gap_atual_pp": -0.4515465481681744,
+      "tendencia_atual": 55.691546548168176,
+      "limiar_2pp": {
+        "limiar_pp": 2.0,
+        "frequencia": "M",
+        "janela_periodos": 24,
+        "n_periodos_avaliacao": 228,
+        "inicio_avaliacao": "2001-03-01",
+        "fim_avaliacao": "2020-02-01",
+        "tp": 16,
+        "fp": 14,
+        "fn": 80,
+        "tn": 118,
+        "precisao_periodo": 0.5333333333333333,
+        "sensibilidade_periodo": 0.16666666666666666,
+        "especificidade_periodo": 0.8939393939393939,
+        "youden_periodo": 0.06060606060606055,
+        "f1_periodo": 0.25396825396825395,
+        "f2_periodo": 0.1932367149758454,
+        "taxa_base_janelas": 0.42105263157894735,
+        "proporcao_periodos_em_alerta": 0.13157894736842105,
+        "recall_eventos_janelas_completas": 0.25,
+        "eventos_completos": 4,
+        "eventos_sinalizados_completos": 1,
+        "episodios_alerta": 5,
+        "episodios_falsos": 3,
+        "eventos": [
+          {
+            "recessao": "1998-1999",
+            "inicio": "1998-11-01",
+            "fim": "1999-03-01",
+            "janela_completa": false,
+            "periodos_janela_observados": 0,
+            "gap_maximo_pp": null,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2001",
+            "inicio": "2001-03-01",
+            "fim": "2001-12-01",
+            "janela_completa": false,
+            "periodos_janela_observados": 9,
+            "gap_maximo_pp": 1.9611803906159686,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2003",
+            "inicio": "2003-06-01",
+            "fim": "2003-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 1.3298367222784222,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2008-2009",
+            "inicio": "2008-10-01",
+            "fim": "2009-03-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 3.2088105419840076,
+            "sinalizado": true,
+            "primeiro_alerta": "2006-11-01",
+            "antecedencia_periodos": 23
+          },
+          {
+            "recessao": "2014-2016",
+            "inicio": "2014-04-01",
+            "fim": "2016-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 0.14933130145276152,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2020",
+            "inicio": "2020-03-01",
+            "fim": "2020-06-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 1.5346244333300731,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          }
+        ],
+        "episodios": [
+          {
+            "inicio": "2001-03-01",
+            "fim": "2001-05-01",
+            "duracao_periodos": 3,
+            "sobrepoe_janela_pre_recessao": false
+          },
+          {
+            "inicio": "2005-11-01",
+            "fim": "2006-01-01",
+            "duracao_periodos": 3,
+            "sobrepoe_janela_pre_recessao": false
+          },
+          {
+            "inicio": "2006-04-01",
+            "fim": "2006-07-01",
+            "duracao_periodos": 4,
+            "sobrepoe_janela_pre_recessao": false
+          },
+          {
+            "inicio": "2006-11-01",
+            "fim": "2006-12-01",
+            "duracao_periodos": 2,
+            "sobrepoe_janela_pre_recessao": true
+          },
+          {
+            "inicio": "2007-08-01",
+            "fim": "2009-01-01",
+            "duracao_periodos": 18,
+            "sobrepoe_janela_pre_recessao": true
+          }
+        ]
+      },
+      "melhor_youden_na_grade": {
+        "limiar_pp": 0.0,
+        "youden": 0.14962121212121215
+      }
+    },
+    "32400000": {
+      "gap_atual_pp": -1.3520652891896532,
+      "tendencia_atual": 56.592065289189655,
+      "limiar_2pp": {
+        "limiar_pp": 2.0,
+        "frequencia": "M",
+        "janela_periodos": 24,
+        "n_periodos_avaliacao": 228,
+        "inicio_avaliacao": "2001-03-01",
+        "fim_avaliacao": "2020-02-01",
+        "tp": 49,
+        "fp": 92,
+        "fn": 47,
+        "tn": 40,
+        "precisao_periodo": 0.3475177304964539,
+        "sensibilidade_periodo": 0.5104166666666666,
+        "especificidade_periodo": 0.30303030303030304,
+        "youden_periodo": -0.18655303030303028,
+        "f1_periodo": 0.41350210970464135,
+        "f2_periodo": 0.46666666666666656,
+        "taxa_base_janelas": 0.42105263157894735,
+        "proporcao_periodos_em_alerta": 0.618421052631579,
+        "recall_eventos_janelas_completas": 0.75,
+        "eventos_completos": 4,
+        "eventos_sinalizados_completos": 3,
+        "episodios_alerta": 3,
+        "episodios_falsos": 1,
+        "eventos": [
+          {
+            "recessao": "1998-1999",
+            "inicio": "1998-11-01",
+            "fim": "1999-03-01",
+            "janela_completa": false,
+            "periodos_janela_observados": 0,
+            "gap_maximo_pp": null,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2001",
+            "inicio": "2001-03-01",
+            "fim": "2001-12-01",
+            "janela_completa": false,
+            "periodos_janela_observados": 9,
+            "gap_maximo_pp": 2.456073453380718,
+            "sinalizado": true,
+            "primeiro_alerta": "2000-12-01",
+            "antecedencia_periodos": 3
+          },
+          {
+            "recessao": "2003",
+            "inicio": "2003-06-01",
+            "fim": "2003-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 2.155050048754891,
+            "sinalizado": true,
+            "primeiro_alerta": "2002-09-01",
+            "antecedencia_periodos": 9
+          },
+          {
+            "recessao": "2008-2009",
+            "inicio": "2008-10-01",
+            "fim": "2009-03-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 9.639676126878037,
+            "sinalizado": true,
+            "primeiro_alerta": "2006-10-01",
+            "antecedencia_periodos": 24
+          },
+          {
+            "recessao": "2014-2016",
+            "inicio": "2014-04-01",
+            "fim": "2016-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 7.331622393140087,
+            "sinalizado": true,
+            "primeiro_alerta": "2012-04-01",
+            "antecedencia_periodos": 24
+          },
+          {
+            "recessao": "2020",
+            "inicio": "2020-03-01",
+            "fim": "2020-06-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": -5.291204688352295,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          }
+        ],
+        "episodios": [
+          {
+            "inicio": "2001-03-01",
+            "fim": "2001-05-01",
+            "duracao_periodos": 3,
+            "sobrepoe_janela_pre_recessao": false
+          },
+          {
+            "inicio": "2002-09-01",
+            "fim": "2002-09-01",
+            "duracao_periodos": 1,
+            "sobrepoe_janela_pre_recessao": true
+          },
+          {
+            "inicio": "2004-10-01",
+            "fim": "2016-02-01",
+            "duracao_periodos": 137,
+            "sobrepoe_janela_pre_recessao": true
+          }
+        ]
+      },
+      "melhor_youden_na_grade": {
+        "limiar_pp": 5.0,
+        "youden": 0.15056818181818166
+      }
+    }
+  },
+  "mensal_principal": {
+    "lambda": 129600.0,
+    "limiar_2pp": {
+      "limiar_pp": 2.0,
+      "frequencia": "M",
+      "janela_periodos": 24,
+      "n_periodos_avaliacao": 228,
+      "inicio_avaliacao": "2001-03-01",
+      "fim_avaliacao": "2020-02-01",
+      "tp": 16,
+      "fp": 14,
+      "fn": 80,
+      "tn": 118,
+      "precisao_periodo": 0.5333333333333333,
+      "sensibilidade_periodo": 0.16666666666666666,
+      "especificidade_periodo": 0.8939393939393939,
+      "youden_periodo": 0.06060606060606055,
+      "f1_periodo": 0.25396825396825395,
+      "f2_periodo": 0.1932367149758454,
+      "taxa_base_janelas": 0.42105263157894735,
+      "proporcao_periodos_em_alerta": 0.13157894736842105,
+      "recall_eventos_janelas_completas": 0.25,
+      "eventos_completos": 4,
+      "eventos_sinalizados_completos": 1,
+      "episodios_alerta": 5,
+      "episodios_falsos": 3,
+      "eventos": [
+        {
+          "recessao": "1998-1999",
+          "inicio": "1998-11-01",
+          "fim": "1999-03-01",
+          "janela_completa": false,
+          "periodos_janela_observados": 0,
+          "gap_maximo_pp": null,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2001",
+          "inicio": "2001-03-01",
+          "fim": "2001-12-01",
+          "janela_completa": false,
+          "periodos_janela_observados": 9,
+          "gap_maximo_pp": 1.9611803906159686,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2003",
+          "inicio": "2003-06-01",
+          "fim": "2003-12-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 24,
+          "gap_maximo_pp": 1.3298367222784222,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2008-2009",
+          "inicio": "2008-10-01",
+          "fim": "2009-03-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 24,
+          "gap_maximo_pp": 3.2088105419840076,
+          "sinalizado": true,
+          "primeiro_alerta": "2006-11-01",
+          "antecedencia_periodos": 23
+        },
+        {
+          "recessao": "2014-2016",
+          "inicio": "2014-04-01",
+          "fim": "2016-12-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 24,
+          "gap_maximo_pp": 0.14933130145276152,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2020",
+          "inicio": "2020-03-01",
+          "fim": "2020-06-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 24,
+          "gap_maximo_pp": 1.5346244333300731,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        }
+      ],
+      "episodios": [
+        {
+          "inicio": "2001-03-01",
+          "fim": "2001-05-01",
+          "duracao_periodos": 3,
+          "sobrepoe_janela_pre_recessao": false
+        },
+        {
+          "inicio": "2005-11-01",
+          "fim": "2006-01-01",
+          "duracao_periodos": 3,
+          "sobrepoe_janela_pre_recessao": false
+        },
+        {
+          "inicio": "2006-04-01",
+          "fim": "2006-07-01",
+          "duracao_periodos": 4,
+          "sobrepoe_janela_pre_recessao": false
+        },
+        {
+          "inicio": "2006-11-01",
+          "fim": "2006-12-01",
+          "duracao_periodos": 2,
+          "sobrepoe_janela_pre_recessao": true
+        },
+        {
+          "inicio": "2007-08-01",
+          "fim": "2009-01-01",
+          "duracao_periodos": 18,
+          "sobrepoe_janela_pre_recessao": true
+        }
+      ]
+    },
+    "melhor_youden_na_grade": {
+      "limiar_pp": 0.0,
+      "youden": 0.14962121212121215
+    },
+    "leave_one_recession_out": [
+      {
+        "recessao_excluida_da_calibracao": "1998-1999",
+        "limiar_escolhido_pp": 0.0,
+        "janela_completa": false,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": null,
+        "antecedencia_periodos": null
+      },
+      {
+        "recessao_excluida_da_calibracao": "2001",
+        "limiar_escolhido_pp": 0.0,
+        "janela_completa": false,
+        "sinalizada_fora_da_calibracao": true,
+        "gap_maximo_pp": 1.9611803906159686,
+        "antecedencia_periodos": 9
+      },
+      {
+        "recessao_excluida_da_calibracao": "2003",
+        "limiar_escolhido_pp": 1.75,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": 1.3298367222784222,
+        "antecedencia_periodos": null
+      },
+      {
+        "recessao_excluida_da_calibracao": "2008-2009",
+        "limiar_escolhido_pp": 0.0,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": true,
+        "gap_maximo_pp": 3.2088105419840076,
+        "antecedencia_periodos": 24
+      },
+      {
+        "recessao_excluida_da_calibracao": "2014-2016",
+        "limiar_escolhido_pp": 0.0,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": true,
+        "gap_maximo_pp": 0.14933130145276152,
+        "antecedencia_periodos": 16
+      },
+      {
+        "recessao_excluida_da_calibracao": "2020",
+        "limiar_escolhido_pp": 2.5,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": 1.5346244333300731,
+        "antecedencia_periodos": null
+      }
+    ],
+    "validacao_cronologica": {
+      "recessoes_treino": [
+        "1998-1999",
+        "2001",
+        "2003",
+        "2008-2009"
+      ],
+      "recessoes_teste": [
+        "2014-2016",
+        "2020"
+      ],
+      "limiar_escolhido_no_treino_pp": 2.5,
+      "resultado_teste": {
+        "limiar_pp": 2.5,
+        "frequencia": "M",
+        "janela_periodos": 24,
+        "n_periodos_avaliacao": 237,
+        "inicio_avaliacao": "2000-06-01",
+        "fim_avaliacao": "2020-02-01",
+        "tp": 0,
+        "fp": 14,
+        "fn": 48,
+        "tn": 175,
+        "precisao_periodo": 0.0,
+        "sensibilidade_periodo": 0.0,
+        "especificidade_periodo": 0.9259259259259259,
+        "youden_periodo": -0.07407407407407407,
+        "f1_periodo": NaN,
+        "f2_periodo": NaN,
+        "taxa_base_janelas": 0.20253164556962025,
+        "proporcao_periodos_em_alerta": 0.05907172995780591,
+        "recall_eventos_janelas_completas": 0.0,
+        "eventos_completos": 2,
+        "eventos_sinalizados_completos": 0,
+        "episodios_alerta": 1,
+        "episodios_falsos": 1,
+        "eventos": [
+          {
+            "recessao": "2014-2016",
+            "inicio": "2014-04-01",
+            "fim": "2016-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 0.14933130145276152,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          },
+          {
+            "recessao": "2020",
+            "inicio": "2020-03-01",
+            "fim": "2020-06-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 24,
+            "gap_maximo_pp": 1.5346244333300731,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          }
+        ],
+        "episodios": [
+          {
+            "inicio": "2007-11-01",
+            "fim": "2008-12-01",
+            "duracao_periodos": 14,
+            "sobrepoe_janela_pre_recessao": false
+          }
+        ]
+      }
+    }
+  },
+  "trimestral_tipo_bis": {
+    "lambda": 400000.0,
+    "limiar_2pp": {
+      "limiar_pp": 2.0,
+      "frequencia": "Q",
+      "janela_periodos": 8,
+      "n_periodos_avaliacao": 76,
+      "inicio_avaliacao": "2001-03-01",
+      "fim_avaliacao": "2019-12-01",
+      "tp": 17,
+      "fp": 30,
+      "fn": 15,
+      "tn": 14,
+      "precisao_periodo": 0.3617021276595745,
+      "sensibilidade_periodo": 0.53125,
+      "especificidade_periodo": 0.3181818181818182,
+      "youden_periodo": -0.15056818181818188,
+      "f1_periodo": 0.4303797468354431,
+      "f2_periodo": 0.4857142857142857,
+      "taxa_base_janelas": 0.42105263157894735,
+      "proporcao_periodos_em_alerta": 0.618421052631579,
+      "recall_eventos_janelas_completas": 0.75,
+      "eventos_completos": 4,
+      "eventos_sinalizados_completos": 3,
+      "episodios_alerta": 3,
+      "episodios_falsos": 1,
+      "eventos": [
+        {
+          "recessao": "1998-1999",
+          "inicio": "1998-11-01",
+          "fim": "1999-03-01",
+          "janela_completa": false,
+          "periodos_janela_observados": 0,
+          "gap_maximo_pp": null,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2001",
+          "inicio": "2001-03-01",
+          "fim": "2001-12-01",
+          "janela_completa": false,
+          "periodos_janela_observados": 3,
+          "gap_maximo_pp": 2.1938080588767157,
+          "sinalizado": true,
+          "primeiro_alerta": "2000-12-01",
+          "antecedencia_periodos": 1
+        },
+        {
+          "recessao": "2003",
+          "inicio": "2003-06-01",
+          "fim": "2003-12-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": 2.0854406070199403,
+          "sinalizado": true,
+          "primeiro_alerta": "2002-09-01",
+          "antecedencia_periodos": 3
+        },
+        {
+          "recessao": "2008-2009",
+          "inicio": "2008-10-01",
+          "fim": "2009-03-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": 9.240748648255739,
+          "sinalizado": true,
+          "primeiro_alerta": "2006-12-01",
+          "antecedencia_periodos": 7
+        },
+        {
+          "recessao": "2014-2016",
+          "inicio": "2014-04-01",
+          "fim": "2016-12-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": 6.965730286410967,
+          "sinalizado": true,
+          "primeiro_alerta": "2012-06-01",
+          "antecedencia_periodos": 7
+        },
+        {
+          "recessao": "2020",
+          "inicio": "2020-03-01",
+          "fim": "2020-06-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": -5.421299893670309,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        }
+      ],
+      "episodios": [
+        {
+          "inicio": "2001-03-01",
+          "fim": "2001-03-01",
+          "duracao_periodos": 1,
+          "sobrepoe_janela_pre_recessao": false
+        },
+        {
+          "inicio": "2002-09-01",
+          "fim": "2002-09-01",
+          "duracao_periodos": 1,
+          "sobrepoe_janela_pre_recessao": true
+        },
+        {
+          "inicio": "2004-12-01",
+          "fim": "2015-12-01",
+          "duracao_periodos": 45,
+          "sobrepoe_janela_pre_recessao": true
+        }
+      ]
+    },
+    "limiar_10pp": {
+      "limiar_pp": 10.0,
+      "frequencia": "Q",
+      "janela_periodos": 8,
+      "n_periodos_avaliacao": 76,
+      "inicio_avaliacao": "2001-03-01",
+      "fim_avaliacao": "2019-12-01",
+      "tp": 0,
+      "fp": 0,
+      "fn": 32,
+      "tn": 44,
+      "precisao_periodo": NaN,
+      "sensibilidade_periodo": 0.0,
+      "especificidade_periodo": 1.0,
+      "youden_periodo": 0.0,
+      "f1_periodo": NaN,
+      "f2_periodo": NaN,
+      "taxa_base_janelas": 0.42105263157894735,
+      "proporcao_periodos_em_alerta": 0.0,
+      "recall_eventos_janelas_completas": 0.0,
+      "eventos_completos": 4,
+      "eventos_sinalizados_completos": 0,
+      "episodios_alerta": 0,
+      "episodios_falsos": 0,
+      "eventos": [
+        {
+          "recessao": "1998-1999",
+          "inicio": "1998-11-01",
+          "fim": "1999-03-01",
+          "janela_completa": false,
+          "periodos_janela_observados": 0,
+          "gap_maximo_pp": null,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2001",
+          "inicio": "2001-03-01",
+          "fim": "2001-12-01",
+          "janela_completa": false,
+          "periodos_janela_observados": 3,
+          "gap_maximo_pp": 2.1938080588767157,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2003",
+          "inicio": "2003-06-01",
+          "fim": "2003-12-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": 2.0854406070199403,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2008-2009",
+          "inicio": "2008-10-01",
+          "fim": "2009-03-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": 9.240748648255739,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2014-2016",
+          "inicio": "2014-04-01",
+          "fim": "2016-12-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": 6.965730286410967,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        },
+        {
+          "recessao": "2020",
+          "inicio": "2020-03-01",
+          "fim": "2020-06-01",
+          "janela_completa": true,
+          "periodos_janela_observados": 8,
+          "gap_maximo_pp": -5.421299893670309,
+          "sinalizado": false,
+          "primeiro_alerta": null,
+          "antecedencia_periodos": null
+        }
+      ],
+      "episodios": []
+    },
+    "melhor_youden_na_grade": {
+      "limiar_pp": 4.75,
+      "youden": 0.15056818181818166
+    },
+    "leave_one_recession_out": [
+      {
+        "recessao_excluida_da_calibracao": "1998-1999",
+        "limiar_escolhido_pp": 4.75,
+        "janela_completa": false,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": null,
+        "antecedencia_periodos": null
+      },
+      {
+        "recessao_excluida_da_calibracao": "2001",
+        "limiar_escolhido_pp": 4.75,
+        "janela_completa": false,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": 2.1938080588767157,
+        "antecedencia_periodos": null
+      },
+      {
+        "recessao_excluida_da_calibracao": "2003",
+        "limiar_escolhido_pp": 4.75,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": 2.0854406070199403,
+        "antecedencia_periodos": null
+      },
+      {
+        "recessao_excluida_da_calibracao": "2008-2009",
+        "limiar_escolhido_pp": 4.75,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": true,
+        "gap_maximo_pp": 9.240748648255739,
+        "antecedencia_periodos": 7
+      },
+      {
+        "recessao_excluida_da_calibracao": "2014-2016",
+        "limiar_escolhido_pp": 9.75,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": 6.965730286410967,
+        "antecedencia_periodos": null
+      },
+      {
+        "recessao_excluida_da_calibracao": "2020",
+        "limiar_escolhido_pp": 4.75,
+        "janela_completa": true,
+        "sinalizada_fora_da_calibracao": false,
+        "gap_maximo_pp": -5.421299893670309,
+        "antecedencia_periodos": null
+      }
+    ],
+    "validacao_cronologica": {
+      "recessoes_treino": [
+        "1998-1999",
+        "2001",
+        "2003",
+        "2008-2009"
+      ],
+      "recessoes_teste": [
+        "2014-2016",
+        "2020"
+      ],
+      "limiar_escolhido_no_treino_pp": 4.75,
+      "resultado_teste": {
+        "limiar_pp": 4.75,
+        "frequencia": "Q",
+        "janela_periodos": 8,
+        "n_periodos_avaliacao": 79,
+        "inicio_avaliacao": "2000-06-01",
+        "fim_avaliacao": "2019-12-01",
+        "tp": 7,
+        "fp": 22,
+        "fn": 9,
+        "tn": 41,
+        "precisao_periodo": 0.2413793103448276,
+        "sensibilidade_periodo": 0.4375,
+        "especificidade_periodo": 0.6507936507936508,
+        "youden_periodo": 0.0882936507936507,
+        "f1_periodo": 0.3111111111111111,
+        "f2_periodo": 0.37634408602150526,
+        "taxa_base_janelas": 0.20253164556962025,
+        "proporcao_periodos_em_alerta": 0.3670886075949367,
+        "recall_eventos_janelas_completas": 0.5,
+        "eventos_completos": 2,
+        "eventos_sinalizados_completos": 1,
+        "episodios_alerta": 1,
+        "episodios_falsos": 0,
+        "eventos": [
+          {
+            "recessao": "2014-2016",
+            "inicio": "2014-04-01",
+            "fim": "2016-12-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 8,
+            "gap_maximo_pp": 6.965730286410967,
+            "sinalizado": true,
+            "primeiro_alerta": "2012-06-01",
+            "antecedencia_periodos": 7
+          },
+          {
+            "recessao": "2020",
+            "inicio": "2020-03-01",
+            "fim": "2020-06-01",
+            "janela_completa": true,
+            "periodos_janela_observados": 8,
+            "gap_maximo_pp": -5.421299893670309,
+            "sinalizado": false,
+            "primeiro_alerta": null,
+            "antecedencia_periodos": null
+          }
+        ],
+        "episodios": [
+          {
+            "inicio": "2006-12-01",
+            "fim": "2013-12-01",
+            "duracao_periodos": 29,
+            "sobrepoe_janela_pre_recessao": true
+          }
+        ]
+      }
+    }
+  },
+  "tendencia_linear": {
+    "inicio": "2004-01-01",
+    "fim": "2019-12-01",
+    "n_obs": 192,
+    "principal_hac12": {
+      "intercept": 28.514095447936597,
+      "beta": 1.6761179251077019,
+      "se_beta_hac": 0.27711669933961797,
+      "ic95_beta_hac": [
+        1.1329691944020506,
+        2.219266655813353
+      ],
+      "se_beta_convencional": 0.07120536359429079,
+      "ic95_beta_convencional": [
+        1.536555412462892,
+        1.8156804377525118
+      ],
+      "r2": 0.7446560384122312,
+      "sigma_residuo_pp": 4.54499056570643
+    },
+    "sensibilidade_hac": {
+      "hac_6": {
+        "intercept": 28.514095447936597,
+        "beta": 1.6761179251077019,
+        "se_beta_hac": 0.2108909627293362,
+        "ic95_beta_hac": [
+          1.262771638158203,
+          2.0894642120572007
+        ],
+        "se_beta_convencional": 0.07120536359429079,
+        "ic95_beta_convencional": [
+          1.536555412462892,
+          1.8156804377525118
+        ],
+        "r2": 0.7446560384122312,
+        "sigma_residuo_pp": 4.54499056570643
+      },
+      "hac_12": {
+        "intercept": 28.514095447936597,
+        "beta": 1.6761179251077019,
+        "se_beta_hac": 0.27711669933961797,
+        "ic95_beta_hac": [
+          1.1329691944020506,
+          2.219266655813353
+        ],
+        "se_beta_convencional": 0.07120536359429079,
+        "ic95_beta_convencional": [
+          1.536555412462892,
+          1.8156804377525118
+        ],
+        "r2": 0.7446560384122312,
+        "sigma_residuo_pp": 4.54499056570643
+      },
+      "hac_24": {
+        "intercept": 28.514095447936597,
+        "beta": 1.6761179251077019,
+        "se_beta_hac": 0.3523801513773128,
+        "ic95_beta_hac": [
+          0.9854528284081687,
+          2.366783021807235
+        ],
+        "se_beta_convencional": 0.07120536359429079,
+        "ic95_beta_convencional": [
+          1.536555412462892,
+          1.8156804377525118
+        ],
+        "r2": 0.7446560384122312,
+        "sigma_residuo_pp": 4.54499056570643
+      }
+    },
+    "diagnosticos_residuos": {
+      "durbin_watson": 0.004982311919676316,
+      "autocorrelacao_residuo_lag1": 0.9975085754024343,
+      "adf_residuos_ct_p": 0.33642469998033053,
+      "kpss_residuos_ct_p": 0.01,
+      "ljung_box_p": {
+        "12": 0.0,
+        "24": 0.0
+      }
+    },
+    "inclinacoes_segmentos": {
+      "2004-2008": {
+        "intercept": 22.35916764506065,
+        "beta": 3.0600483411655826,
+        "se_beta_hac": 0.29124847582263125,
+        "ic95_beta_hac": [
+          2.489201328553225,
+          3.63089535377794
+        ],
+        "se_beta_convencional": 0.09558422403267862,
+        "ic95_beta_convencional": [
+          2.8727032620615325,
+          3.2473934202696326
+        ],
+        "r2": 0.9464404230952231,
+        "sigma_residuo_pp": 1.0592972265809382
+      },
+      "2009-2013": {
+        "intercept": 39.54664154328772,
+        "beta": 2.2455931870001056,
+        "se_beta_hac": 0.06401503950827726,
+        "ic95_beta_hac": [
+          2.1201237095638823,
+          2.371062664436329
+        ],
+        "se_beta_convencional": 0.04009917255670408,
+        "ic95_beta_convencional": [
+          2.1669988087889656,
+          2.3241875652112456
+        ],
+        "r2": 0.9818415793927214,
+        "sigma_residuo_pp": 0.44448211060470505
+      },
+      "2014-2016": {
+        "intercept": 51.30338245492747,
+        "beta": 0.21460596532378962,
+        "se_beta_hac": 0.5093440378302546,
+        "ic95_beta_hac": [
+          -0.7837083488235094,
+          1.2129202794710885
+        ],
+        "se_beta_convencional": 0.22899766694041185,
+        "ic95_beta_convencional": [
+          -0.23422946187941762,
+          0.6634413925269969
+        ],
+        "r2": 0.025180635965269205,
+        "sigma_residuo_pp": 1.172833771814247
+      },
+      "2017-2019": {
+        "intercept": 47.85755282324442,
+        "beta": -0.8002495334399921,
+        "se_beta_hac": 0.26048525305762626,
+        "ic95_beta_hac": [
+          -1.3108006294329395,
+          -0.2896984374470446
+        ],
+        "se_beta_convencional": 0.11967412060712783,
+        "ic95_beta_convencional": [
+          -1.0348108098299627,
+          -0.5656882570500215
+        ],
+        "r2": 0.5680603768013648,
+        "sigma_residuo_pp": 0.6122492143660738
+      },
+      "2004-2014-03": {
+        "intercept": 22.996916113629222,
+        "beta": 2.909198947214984,
+        "se_beta_hac": 0.08117701265710757,
+        "ic95_beta_hac": [
+          2.750092002407053,
+          3.068305892022915
+        ],
+        "se_beta_convencional": 0.035123475277472165,
+        "ic95_beta_convencional": [
+          2.8403569356711387,
+          2.9780409587588297
+        ],
+        "r2": 0.98266832858941,
+        "sigma_residuo_pp": 1.1478436568763917
+      }
+    }
+  },
+  "projecao": {
+    "horizonte_meses": 16,
+    "data_final": "2027-12-01",
+    "ar1_gap": {
+      "intercepto_pp": -0.0013454280549903956,
+      "phi": 0.9788649355469945,
+      "media_estacionaria_pp": -0.06365857355117124,
+      "meia_vida_meses": 32.44826854764974,
+      "desvio_inovacoes_pp": 0.3431395271019449,
+      "n_obs_gap": 315
+    },
+    "cenarios": {
+      "base_beta_2004_2019": {
+        "nivel_final_mediana": 57.72759283776932,
+        "nivel_final_p05": 55.67075913744538,
+        "nivel_final_p95": 59.48544393121882,
+        "nivel_final_media": 57.67929888148641,
+        "gap_final_mediana_pp": -0.19877761054246165,
+        "gap_final_p05_pp": -2.2556113108663993,
+        "gap_final_p95_pp": 1.559073482907036,
+        "prob_nivel_final": {
+          "55.0": 0.9842,
+          "57.5": 0.5852,
+          "60.0": 0.0182
+        },
+        "prob_nivel_algum_mes": {
+          "55.0": 0.999,
+          "57.5": 0.644,
+          "60.0": 0.0194
+        },
+        "prob_gap_final": {
+          "0.0": 0.4256,
+          "0.5": 0.2534,
+          "2.0": 0.0212,
+          "10.0": 0.0
+        },
+        "prob_gap_algum_mes": {
+          "0.0": 0.6918,
+          "0.5": 0.4264,
+          "2.0": 0.034,
+          "10.0": 0.0
+        }
+      },
+      "quebra_beta_zero": {
+        "nivel_final_mediana": 55.49276893762571,
+        "nivel_final_p05": 53.43593523730178,
+        "nivel_final_p95": 57.250620031075215,
+        "nivel_final_media": 55.44447498134279,
+        "gap_final_mediana_pp": -0.19877761054246165,
+        "gap_final_p05_pp": -2.2556113108663993,
+        "gap_final_p95_pp": 1.559073482907036,
+        "prob_nivel_final": {
+          "55.0": 0.6732,
+          "57.5": 0.0332,
+          "60.0": 0.0
+        },
+        "prob_nivel_algum_mes": {
+          "55.0": 0.9694,
+          "57.5": 0.0516,
+          "60.0": 0.0
+        },
+        "prob_gap_final": {
+          "0.0": 0.4256,
+          "0.5": 0.2534,
+          "2.0": 0.0212,
+          "10.0": 0.0
+        },
+        "prob_gap_algum_mes": {
+          "0.0": 0.6918,
+          "0.5": 0.4264,
+          "2.0": 0.034,
+          "10.0": 0.0
+        }
+      },
+      "beta_pre_2014": {
+        "nivel_final_mediana": 59.37170086724569,
+        "nivel_final_p05": 57.31486716692176,
+        "nivel_final_p95": 61.129551960695196,
+        "nivel_final_media": 59.323406910962774,
+        "gap_final_mediana_pp": -0.19877761054246165,
+        "gap_final_p05_pp": -2.2556113108663993,
+        "gap_final_p95_pp": 1.559073482907036,
+        "prob_nivel_final": {
+          "55.0": 0.9992,
+          "57.5": 0.935,
+          "60.0": 0.2758
+        },
+        "prob_nivel_algum_mes": {
+          "55.0": 1.0,
+          "57.5": 0.955,
+          "60.0": 0.2898
+        },
+        "prob_gap_final": {
+          "0.0": 0.4256,
+          "0.5": 0.2534,
+          "2.0": 0.0212,
+          "10.0": 0.0
+        },
+        "prob_gap_algum_mes": {
+          "0.0": 0.6918,
+          "0.5": 0.4264,
+          "2.0": 0.034,
+          "10.0": 0.0
+        }
+      }
+    },
+    "ensemble_mistura_igual": {
+      "nivel_final_mediana": 57.57734493208312,
+      "nivel_final_p05": 54.21725470497687,
+      "nivel_final_p95": 60.48074881388779,
+      "nivel_final_media": 57.447949700298324,
+      "gap_final_mediana_pp": -0.21094011422093017,
+      "gap_final_p05_pp": -2.3332669881250423,
+      "gap_final_p95_pp": 1.5445969301551743,
+      "prob_nivel_final": {
+        "55.0": 0.8812,
+        "57.5": 0.5122,
+        "60.0": 0.0946
+      },
+      "prob_nivel_algum_mes": {
+        "55.0": 0.9878,
+        "57.5": 0.5454,
+        "60.0": 0.0992
+      },
+      "prob_gap_final": {
+        "0.0": 0.417,
+        "0.5": 0.2358,
+        "2.0": 0.0234,
+        "10.0": 0.0
+      },
+      "prob_gap_algum_mes": {
+        "0.0": 0.7,
+        "0.5": 0.438,
+        "2.0": 0.0348,
+        "10.0": 0.0
+      },
+      "pesos_cenarios": {
+        "base_beta_2004_2019": 0.3333333333333333,
+        "quebra_beta_zero": 0.3333333333333333,
+        "beta_pre_2014": 0.3333333333333333
+      },
+      "trajetorias_por_cenario": {
+        "base_beta_2004_2019": 1667,
+        "quebra_beta_zero": 1667,
+        "beta_pre_2014": 1666
+      },
+      "interpretacao": "Intervalo de cenários simulados sob pesos declarados; não é intervalo de confiança frequentista nem probabilidade calibrada."
+    }
+  },
+  "avisos_metodologicos": [
+    "Recall dentro da amostra não é prova de capacidade preditiva.",
+    "Janelas incompletas por burn-in do HP são excluídas do recall principal.",
+    "O ensemble é uma mistura de cenários mecânicos com pesos iguais declarados.",
+    "Extensões redesenhadas ficam em extensoes.py; o núcleo não as trata como prova."
+  ]
+}
