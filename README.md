@@ -44,7 +44,7 @@ da amostra e Logit mal calibrado no walk-forward. Ver
 
 ```bash
 python -m venv .venv
-.venv/bin/pip install -r requirements.txt pytest
+.venv/bin/pip install -r requirements-lock.txt  # versões exatas testadas
 .venv/bin/python -m pytest -q
 .venv/bin/python mesec_br.py --extensions
 ```
@@ -55,7 +55,9 @@ Para baixar novamente as séries do SGS:
 .venv/bin/python mesec_br.py --extensions --refresh-data
 ```
 
-Notebook de leitura e execução: `MESEC_BR_11_2.ipynb`.
+Notebook executado limpo (núcleo, extensões, robustez e inferência final):
+`MESEC_BR_11_2.ipynb`. A suíte tem **21 testes** e roda também em CI
+(`.github/workflows/tests.yml`, Python 3.12 + lockfile) a cada push/PR.
 
 ## Estrutura
 
@@ -63,7 +65,9 @@ Notebook de leitura e execução: `MESEC_BR_11_2.ipynb`.
 - `extensoes.py` — extensões redesenhadas.
 - `data/` — cache auditável das séries SGS e metadados.
 - `output/` — resultados JSON/CSV gerados até ago/2026.
-- `tests/` — testes automatizados.
+- `tests/` — 21 testes automatizados (núcleo, extensões, robustez, inferência).
+- `requirements-lock.txt` — versões exatas testadas (Python 3.12.3).
+- `.github/workflows/tests.yml` — CI rodando a suíte com o lockfile.
 - `CORRECOES_E_RESULTADOS.md` — núcleo corrigido e primeiros resultados.
 - `EXTENSOES_RESULTADOS.md` — extensões, resultados e limites.
 
@@ -92,13 +96,9 @@ make run
 make hashes
 ```
 
-**Licença:** nenhuma licença de uso, cópia, modificação ou redistribuição foi
-escolhida até esta versão. A ausência de um arquivo `LICENSE` significa que
-não se deve presumir permissão além daquela concedida pela legislação
-aplicável e pelas regras da plataforma onde o repositório estiver publicado.
-A escolha da licença depende do autor.
+**Licença:** MIT — veja o arquivo `LICENSE`.
 
-## Robustez v11.2.0
+## Robustez v11.1.0
 
 Execute `.venv/bin/python robustez.py` para gerar sensibilidade, custo-perda, revisões do filtro e avaliação pseudo-fora-da-amostra. Veja `ROBUSTEZ_RESULTADOS.md`.
 

@@ -8,7 +8,7 @@ authors:
 version: "11.2.0"
 date-released: "2026-12-31"
 repository-code: "https://github.com/pedrohenriquefpt2-creator/mesec-br-v10-2"
-abstract: "Código corrigido do MESEC-BR: gap de crédito em pontos percentuais, filtro HP one-sided com burn-in, métricas coerentes, validação temporal, tendência HAC, bootstrap AR(1), ensemble por mistura de trajetórias e extensões redesenhadas."
+abstract: "Código corrigido do MESEC-BR: gap de crédito em pontos percentuais, filtro HP one-sided com burn-in, métricas coerentes, validação temporal, tendência HAC, bootstrap AR(1), ensemble por mistura de trajetórias, extensões redesenhadas, robustez e inferência final (Diebold-Mariano HAC, incerteza das métricas, quebras e indicadores alternativos). Ambiente fixado em requirements-lock.txt; 21 testes em CI."
 keywords:
   - crédito
   - gap de crédito

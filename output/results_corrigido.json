@@ -1,5 +1,5 @@
 {
-  "versao": "11.0.0-dev",
+  "versao": "11.0.0",
   "config": {
     "sample_end": "2026-08-01",
     "projection_end": "2027-12-01",

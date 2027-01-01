@@ -2289,12 +2289,12 @@
     }
   ],
   "arquivos": {
-    "diebold_mariano": "/home/hatch/workspace/mesec-br-corrigido/output/inferencia_diebold_mariano.csv",
-    "alerta_incerteza": "/home/hatch/workspace/mesec-br-corrigido/output/inferencia_alerta_incerteza.csv",
-    "quebras": "/home/hatch/workspace/mesec-br-corrigido/output/inferencia_quebras.csv",
-    "ensemble_sensibilidade": "/home/hatch/workspace/mesec-br-corrigido/output/inferencia_ensemble_sensibilidade.csv",
-    "indicadores": "/home/hatch/workspace/mesec-br-corrigido/output/inferencia_indicadores.csv",
-    "json": "/home/hatch/workspace/mesec-br-corrigido/output/results_inferencia_final.json",
-    "relatorio": "/home/hatch/workspace/mesec-br-corrigido/INFERENCIA_FINAL_RESULTADOS.md"
+    "diebold_mariano": "output/inferencia_diebold_mariano.csv",
+    "alerta_incerteza": "output/inferencia_alerta_incerteza.csv",
+    "quebras": "output/inferencia_quebras.csv",
+    "ensemble_sensibilidade": "output/inferencia_ensemble_sensibilidade.csv",
+    "indicadores": "output/inferencia_indicadores.csv",
+    "json": "output/results_inferencia_final.json",
+    "relatorio": "/home/hatch/workspace/mesec-br-github-v11/INFERENCIA_FINAL_RESULTADOS.md"
   }
 }

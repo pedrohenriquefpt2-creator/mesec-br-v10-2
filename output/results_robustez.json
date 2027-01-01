@@ -1792,15 +1792,15 @@
     }
   ],
   "arquivos": {
-    "eventos_completos": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_eventos_completos.csv",
-    "sensibilidade": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_sensibilidade.csv",
-    "custo_perda_grade": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_custo_perda_grade.csv",
-    "custo_perda_resumo": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_custo_perda_resumo.csv",
-    "revisoes_resumo": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_revisoes_resumo.csv",
-    "revisoes_episodios": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_revisoes_episodios.csv",
-    "projecao_oos_previsoes": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_projecao_oos_previsoes.csv",
-    "projecao_oos_resumo": "/home/hatch/workspace/mesec-br-corrigido/output/robustez_projecao_oos_resumo.csv",
-    "figura": "/home/hatch/workspace/mesec-br-corrigido/output/robustez.png",
-    "json": "/home/hatch/workspace/mesec-br-corrigido/output/results_robustez.json"
+    "eventos_completos": "output/robustez_eventos_completos.csv",
+    "sensibilidade": "output/robustez_sensibilidade.csv",
+    "custo_perda_grade": "output/robustez_custo_perda_grade.csv",
+    "custo_perda_resumo": "output/robustez_custo_perda_resumo.csv",
+    "revisoes_resumo": "output/robustez_revisoes_resumo.csv",
+    "revisoes_episodios": "output/robustez_revisoes_episodios.csv",
+    "projecao_oos_previsoes": "output/robustez_projecao_oos_previsoes.csv",
+    "projecao_oos_resumo": "output/robustez_projecao_oos_resumo.csv",
+    "figura": "output/robustez.png",
+    "json": "output/results_robustez.json"
   }
 }

@@ -6,19 +6,17 @@ silenciosamente a amostra. Ele não substitui `CORRECOES_E_RESULTADOS.md` nem
 
 ## Ambiente
 
-- Python 3.10 ou superior é recomendado; o código usa anotações modernas e
-  depende de NumPy, pandas, SciPy, statsmodels e Matplotlib.
-- As faixas aceitas estão em `requirements.txt`. Elas não são um lockfile:
-  instalações futuras dentro das faixas podem produzir diferenças numéricas
-  pequenas. Para auditoria estrita, registre `python --version` e
-  `pip freeze` junto aos resultados.
-- `pytest` é dependência de desenvolvimento e é instalado separadamente pelo
-  comando de setup, não pelo `requirements.txt` de execução.
+- Ambiente testado: **Python 3.12.3** com as versões exatas de
+  `requirements-lock.txt` (inclui dependências transitivas e `pytest==9.2.0`):
+  NumPy 2.6.0, pandas 3.1.2, SciPy 1.18.1, statsmodels 0.15.0,
+  Matplotlib 3.11.2 e scikit-learn 1.10.0.
+- `requirements.txt` mantém apenas faixas de compatibilidade para uso
+  flexível; para auditoria/reprodução, instale o lockfile.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install --upgrade pip
-.venv/bin/pip install -r requirements.txt pytest
+.venv/bin/pip install -r requirements-lock.txt
 ```
 
 Ou, em sistemas com GNU Make:
@@ -69,10 +67,20 @@ atualizar, preserve os hashes abaixo ou trabalhe em uma cópia/branch separada.
 .venv/bin/python -m pytest -q
 ```
 
-A suíte versionada contém oito testes: cinco do núcleo e três das extensões.
-Ela verifica propriedades e contratos internos importantes, mas não prova
-validade econômica, capacidade preditiva nem ausência de erros fora dos casos
-cobertos.
+A suíte versionada contém **21 testes**: cinco do núcleo, três das extensões,
+seis da robustez (incluindo não vazamento temporal) e sete da inferência
+final. O workflow `.github/workflows/tests.yml` roda a suíte em CI
+(ubuntu-latest, Python 3.12, instalação pelo lockfile) a cada push e
+pull request. Os testes verificam propriedades e contratos internos, mas
+não provam validade econômica, capacidade preditiva nem ausência de erros
+fora dos casos cobertos.
+
+O notebook `MESEC_BR_11_2.ipynb` foi executado limpo de ponta a ponta
+(núcleo, extensões, robustez e inferência final) no ambiente do lockfile;
+as saídas das células estão gravadas no próprio arquivo. Como
+`nbconvert`/`papermill` não fazem parte do lockfile, a execução foi feita
+rodando as células de código em ordem, num namespace único, com captura de
+stdout — equivalente para este notebook, que não usa magics nem widgets.
 
 ## Dados e metadados
 
@@ -109,8 +117,10 @@ Hashes das saídas JSON versionadas antes de uma nova execução:
 
 | Arquivo | SHA-256 |
 |---|---|
-| `output/results_corrigido.json` | `7283d029995d3e67919107834b38ac3ce762bea4ea2e165d34592215f9cf7c44` |
-| `output/results_extensoes.json` | `9e66d67fbdbeba72a2df9e1167de851dbdd12be05270e409a148a93cd63bed82` |
+| `output/results_corrigido.json` | `1cdf00e0c511e4741d9eb4e55807e6c83ca28cbbd99cc36b37fa4c9ddfeffd18` |
+| `output/results_extensoes.json` | `f35256f4275a96e05c6619ab140f26611747883ab5234425edc9402ed1708338` |
+| `output/results_robustez.json` | `f54bcc108302ec4ba4a0d6a75a2f231c122d4879698f41037eaea9b7f2668a72` |
+| `output/results_inferencia_final.json` | `72b27df27faa728634be3d41afe464a7813ecd6a60b35a00c2d4bb163f8df4f7` |
 
 Uma reexecução pode alterar formatação, metadados temporais ou últimos dígitos
 numéricos conforme versões das bibliotecas; por isso, divergência de hash das
@@ -123,8 +133,8 @@ saídas exige comparação de conteúdo, não apenas rejeição automática.
 - `output/results_extensoes.json` — CCF, projeções locais, VAR/Granger, gate
   Johansen/VECM, M0–M3 e Logit Firth.
 - CSVs de calibração e séries do gap em `output/`.
-- `MESEC_BR_11_2.ipynb` — notebook de leitura/execução resumida; os scripts e
-  JSONs são a fonte primária de auditoria.
+- `MESEC_BR_11_2.ipynb` — notebook executado limpo de ponta a ponta; os
+  scripts e JSONs são a fonte primária de auditoria.
 
 ## Limitações que afetam a reprodução e a interpretação
 
@@ -137,13 +147,14 @@ saídas exige comparação de conteúdo, não apenas rejeição automática.
    intervalo não é intervalo de confiança frequentista calibrado.
 5. As extensões não sustentam VECM nem ganho preditivo robusto fora da amostra;
    o Logit Firth apresentou má calibração no walk-forward.
-6. Dependências são declaradas por faixas, sem lockfile nem imagem de contêiner.
-7. Não há CI versionado neste pacote local; testes devem ser executados pelo
-   usuário antes de comparar resultados.
+6. O lockfile fixa versões para Python 3.12; outras versões de Python ou
+   plataformas podem resolver rodas (wheels) diferentes e produzir
+   diferenças numéricas pequenas. Não há imagem de contêiner.
+7. O CI roda os 21 testes, mas não reexecuta o pipeline completo nem o
+   notebook; a reprodução integral continua sendo o roteiro local acima.
 
 ## Licença
 
-Nenhuma licença foi escolhida para esta versão. Não há arquivo `LICENSE`, e o
-`CITATION.cff` não declara licença. Citar o software não concede, por si só,
-permissão de uso, cópia, modificação ou redistribuição além da legislação
-aplicável e das regras da plataforma de publicação. A escolha cabe ao autor.
+O código é distribuído sob a licença MIT (arquivo `LICENSE`); o
+`CITATION.cff` declara `license: MIT`. Citar o software continua sendo a
+forma esperada de atribuição acadêmica.
